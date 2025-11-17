@@ -1,0 +1,2865 @@
+origin,destination,weight
+Ethiopia,Somalia,616940.0
+Ethiopia,Sudan,53857.0
+Ethiopia,Uganda,103.0
+Malawi,India,1362.0
+Malawi,Mozambique,1075410.0
+Malawi,Somalia,211.0
+Mozambique,India,1143.0
+Mozambique,Malawi,2103.0
+Mozambique,Pakistan,866.0
+Mozambique,Portugal,6499.0
+Somalia,Ethiopia,460000.0
+Uganda,Bangladesh,50.0
+Uganda,Belgium,45.0
+Uganda,Canada,101.0
+Uganda,China,142.0
+Uganda,Ethiopia,168.0
+Uganda,France,250.0
+Uganda,Germany,234.0
+Uganda,Greece,41.0
+Uganda,India,1359.0
+Uganda,Italy,404.0
+Uganda,Japan,71.0
+Uganda,Mozambique,234.0
+Uganda,Netherlands,215.0
+Uganda,Pakistan,224.0
+Uganda,Republic of Korea,61.0
+Uganda,Russian Federation,305.0
+Uganda,Somalia,392.0
+Uganda,Spain,61.0
+Uganda,Sudan,126304.0
+Uganda,United States of America,503.0
+Egypt,Argentina,322.0
+Egypt,Armenia,179.0
+Egypt,Australia,525.0
+Egypt,Austria,716.0
+Egypt,Azerbaijan,24.0
+Egypt,Bangladesh,112.0
+Egypt,Belarus,246.0
+Egypt,Belgium,672.0
+Egypt,Bosnia and Herzegovina,23.0
+Egypt,Brazil,137.0
+Egypt,Burkina Faso,67.0
+Egypt,Canada,331.0
+Egypt,Chile,21.0
+Egypt,China,479.0
+Egypt,Colombia,65.0
+Egypt,Côte d'Ivoire,208.0
+Egypt,Croatia,124.0
+Egypt,El Salvador,160.0
+Egypt,Ethiopia,567.0
+Egypt,France,3089.0
+Egypt,Germany,9692.0
+Egypt,Greece,1306.0
+Egypt,India,801.0
+Egypt,Indonesia,1481.0
+Egypt,Iran (Islamic Republic of),134.0
+Egypt,Iraq,1359.0
+Egypt,Israel,995.0
+Egypt,Italy,4657.0
+Egypt,Japan,1455.0
+Egypt,Jordan,3386.0
+Egypt,Kazakhstan,142.0
+Egypt,Kuwait,2103.0
+Egypt,Kyrgyzstan,48.0
+Egypt,Lebanon,2317.0
+Egypt,Malawi,23.0
+Egypt,Malaysia,2445.0
+Egypt,Mali,241.0
+Egypt,Mexico,71.0
+Egypt,Morocco,527.0
+Egypt,Mozambique,14.0
+Egypt,Netherlands,1068.0
+Egypt,New Zealand,114.0
+Egypt,Pakistan,387.0
+Egypt,Philippines,677.0
+Egypt,Poland,407.0
+Egypt,Portugal,44.0
+Egypt,Republic of Korea,282.0
+Egypt,Republic of Moldova,48.0
+Egypt,Romania,226.0
+Egypt,Russian Federation,9311.0
+Egypt,Saudi Arabia,4546.0
+Egypt,Somalia,1372.0
+Egypt,Spain,449.0
+Egypt,Sri Lanka,249.0
+Egypt,State of Palestine,53328.0
+Egypt,Sudan,15184.0
+Egypt,Sweden,358.0
+Egypt,Switzerland,1775.0
+Egypt,Syrian Arab Republic,5259.0
+Egypt,Tajikistan,47.0
+Egypt,Thailand,967.0
+Egypt,Turkey,770.0
+Egypt,Uganda,91.0
+Egypt,Ukraine,67.0
+Egypt,United Arab Emirates,464.0
+Egypt,United States of America,6679.0
+Egypt,Uzbekistan,85.0
+Egypt,Venezuela (Bolivarian Republic of),26.0
+Morocco,Belgium,959.0
+Morocco,Egypt,1271.0
+Morocco,France,15056.0
+Morocco,Germany,984.0
+Morocco,Iraq,1171.0
+Morocco,Italy,1296.0
+Morocco,Lebanon,923.0
+Morocco,Spain,2802.0
+Morocco,Syrian Arab Republic,1399.0
+Morocco,United States of America,1250.0
+Sudan,China,1678.0
+Sudan,Egypt,21455.0
+Sudan,Ethiopia,942295.0
+Sudan,India,2259.0
+Sudan,Mali,1058.0
+Sudan,Uganda,74433.0
+Burkina Faso,Côte d'Ivoire,243776.0
+Burkina Faso,Mali,37576.0
+Côte d'Ivoire,Burkina Faso,927756.0
+Côte d'Ivoire,Mali,422476.0
+Mali,Burkina Faso,23024.0
+Mali,China,301.0
+Mali,Côte d'Ivoire,48556.0
+Mali,France,2689.0
+Mali,Russian Federation,384.0
+Mali,United States of America,233.0
+Kazakhstan,Armenia,7596.0
+Kazakhstan,Azerbaijan,35789.0
+Kazakhstan,Belarus,72545.0
+Kazakhstan,China,695.0
+Kazakhstan,Georgia,3773.0
+Kazakhstan,Germany,380407.0
+Kazakhstan,Greece,18571.0
+Kazakhstan,Kyrgyzstan,5606.0
+Kazakhstan,Latvia,358.0
+Kazakhstan,Poland,23820.0
+Kazakhstan,Republic of Korea,41045.0
+Kazakhstan,Republic of Moldova,13149.0
+Kazakhstan,Russian Federation,2474111.0
+Kazakhstan,Tajikistan,5085.0
+Kazakhstan,Turkey,19692.0
+Kazakhstan,Ukraine,356063.0
+Kazakhstan,Uzbekistan,131905.0
+Kyrgyzstan,Armenia,7381.0
+Kyrgyzstan,Azerbaijan,14455.0
+Kyrgyzstan,Belarus,30187.0
+Kyrgyzstan,China,770.0
+Kyrgyzstan,Georgia,10351.0
+Kyrgyzstan,Germany,15254.0
+Kyrgyzstan,Kazakhstan,38405.0
+Kyrgyzstan,Latvia,2526.0
+Kyrgyzstan,Poland,6934.0
+Kyrgyzstan,Republic of Korea,1459.0
+Kyrgyzstan,Republic of Moldova,8066.0
+Kyrgyzstan,Romania,713.0
+Kyrgyzstan,Russian Federation,349174.0
+Kyrgyzstan,Tajikistan,6041.0
+Kyrgyzstan,Turkey,833.0
+Kyrgyzstan,Ukraine,85115.0
+Kyrgyzstan,Uzbekistan,18416.0
+Kyrgyzstan,Viet Nam,372.0
+Tajikistan,Armenia,257.0
+Tajikistan,Austria,98.0
+Tajikistan,Azerbaijan,257.0
+Tajikistan,Belarus,893.0
+Tajikistan,Canada,77.0
+Tajikistan,China,74.0
+Tajikistan,Georgia,872.0
+Tajikistan,Germany,205.0
+Tajikistan,India,935.0
+Tajikistan,Iran (Islamic Republic of),1813.0
+Tajikistan,Iraq,97.0
+Tajikistan,Kazakhstan,1101.0
+Tajikistan,Kyrgyzstan,20042.0
+Tajikistan,Netherlands,78.0
+Tajikistan,New Zealand,166.0
+Tajikistan,Pakistan,178.0
+Tajikistan,Poland,58.0
+Tajikistan,Republic of Moldova,2071.0
+Tajikistan,Russian Federation,363565.0
+Tajikistan,Switzerland,81.0
+Tajikistan,Turkey,1175.0
+Tajikistan,Ukraine,3990.0
+Tajikistan,United States of America,417.0
+Tajikistan,Uzbekistan,18848.0
+Uzbekistan,Armenia,9213.0
+Uzbekistan,Azerbaijan,23261.0
+Uzbekistan,Belarus,37057.0
+Uzbekistan,Germany,19362.0
+Uzbekistan,Kazakhstan,30344.0
+Uzbekistan,Kyrgyzstan,5481.0
+Uzbekistan,Russian Federation,1267201.0
+Uzbekistan,Tajikistan,4971.0
+Uzbekistan,Ukraine,180213.0
+China,Australia,2417.0
+China,Bangladesh,1858.0
+China,Brazil,12090.0
+China,Canada,3756.0
+China,"China, Hong Kong Special Administrative Region",2458.0
+China,India,4496.0
+China,Indonesia,21305.0
+China,Japan,4547.0
+China,Malaysia,3195.0
+China,Pakistan,1817.0
+China,Philippines,28155.0
+China,Republic of Korea,148141.0
+China,Russian Federation,1080.0
+China,Sri Lanka,3026.0
+China,Thailand,5839.0
+China,United States of America,16962.0
+China,Viet Nam,18063.0
+"China, Hong Kong Special Administrative Region",Australia,6092.0
+"China, Hong Kong Special Administrative Region",Bangladesh,297.0
+"China, Hong Kong Special Administrative Region",Canada,8414.0
+"China, Hong Kong Special Administrative Region",China,1659157.0
+"China, Hong Kong Special Administrative Region",France,1470.0
+"China, Hong Kong Special Administrative Region",Germany,1323.0
+"China, Hong Kong Special Administrative Region",India,12064.0
+"China, Hong Kong Special Administrative Region",Indonesia,90186.0
+"China, Hong Kong Special Administrative Region",Italy,430.0
+"China, Hong Kong Special Administrative Region",Japan,9505.0
+"China, Hong Kong Special Administrative Region",Malaysia,10234.0
+"China, Hong Kong Special Administrative Region",Nepal,6254.0
+"China, Hong Kong Special Administrative Region",Netherlands,683.0
+"China, Hong Kong Special Administrative Region",New Zealand,1506.0
+"China, Hong Kong Special Administrative Region",Pakistan,5062.0
+"China, Hong Kong Special Administrative Region",Philippines,79010.0
+"China, Hong Kong Special Administrative Region",Portugal,73.0
+"China, Hong Kong Special Administrative Region",Republic of Korea,3238.0
+"China, Hong Kong Special Administrative Region",Russian Federation,59.0
+"China, Hong Kong Special Administrative Region",Spain,269.0
+"China, Hong Kong Special Administrative Region",Sri Lanka,524.0
+"China, Hong Kong Special Administrative Region",Switzerland,487.0
+"China, Hong Kong Special Administrative Region",Thailand,12860.0
+"China, Hong Kong Special Administrative Region",United States of America,7599.0
+"China, Hong Kong Special Administrative Region",Viet Nam,7324.0
+Japan,Argentina,2657.0
+Japan,Australia,3976.0
+Japan,Austria,309.0
+Japan,Bangladesh,2110.0
+Japan,Belgium,402.0
+Japan,Brazil,56445.0
+Japan,Canada,4910.0
+Japan,China,150383.0
+Japan,Egypt,368.0
+Japan,France,3167.0
+Japan,Germany,3607.0
+Japan,India,3108.0
+Japan,Indonesia,3624.0
+Japan,Iran (Islamic Republic of),1237.0
+Japan,Italy,940.0
+Japan,Malaysia,4684.0
+Japan,Mexico,786.0
+Japan,Netherlands,749.0
+Japan,New Zealand,1275.0
+Japan,Pakistan,2068.0
+Japan,Philippines,49106.0
+Japan,Poland,359.0
+Japan,Portugal,319.0
+Japan,Republic of Korea,688141.0
+Japan,Russian Federation,440.0
+Japan,Spain,856.0
+Japan,Sri Lanka,1206.0
+Japan,Sweden,586.0
+Japan,Switzerland,980.0
+Japan,Thailand,6726.0
+Japan,United States of America,38375.0
+Japan,Viet Nam,6235.0
+Republic of Korea,Australia,315.0
+Republic of Korea,Bangladesh,658.0
+Republic of Korea,Canada,513.0
+Republic of Korea,China,19827.0
+Republic of Korea,France,507.0
+Republic of Korea,Germany,645.0
+Republic of Korea,India,136.0
+Republic of Korea,Indonesia,65.0
+Republic of Korea,Japan,4447.0
+Republic of Korea,Kazakhstan,97.0
+Republic of Korea,Malaysia,51.0
+Republic of Korea,Nepal,10.0
+Republic of Korea,New Zealand,39.0
+Republic of Korea,Pakistan,269.0
+Republic of Korea,Philippines,482.0
+Republic of Korea,Russian Federation,37.0
+Republic of Korea,Sri Lanka,60.0
+Republic of Korea,Thailand,43.0
+Republic of Korea,United States of America,11713.0
+Republic of Korea,Uzbekistan,30.0
+Republic of Korea,Viet Nam,215.0
+Indonesia,Australia,5963.0
+Indonesia,Canada,286.0
+Indonesia,China,258310.0
+Indonesia,India,7818.0
+Indonesia,Japan,12535.0
+Indonesia,Jordan,4851.0
+Indonesia,Malaysia,5406.0
+Indonesia,Netherlands,928.0
+Indonesia,Pakistan,5486.0
+Indonesia,Philippines,3472.0
+Indonesia,Republic of Korea,10866.0
+Indonesia,Saudi Arabia,5544.0
+Indonesia,Syrian Arab Republic,3465.0
+Indonesia,Thailand,1458.0
+Indonesia,United States of America,8745.0
+Malaysia,Australia,1851.0
+Malaysia,Bangladesh,23930.0
+Malaysia,China,91377.0
+Malaysia,India,20808.0
+Malaysia,Indonesia,252710.0
+Malaysia,Iraq,32.0
+Malaysia,Japan,5255.0
+Malaysia,Nepal,14931.0
+Malaysia,New Zealand,746.0
+Malaysia,Pakistan,3208.0
+Malaysia,Philippines,104730.0
+Malaysia,Republic of Korea,1194.0
+Malaysia,Somalia,51.0
+Malaysia,Sri Lanka,1194.0
+Malaysia,Thailand,31127.0
+Malaysia,Viet Nam,12877.0
+Philippines,Argentina,32.0
+Philippines,Armenia,31.0
+Philippines,Australia,943.0
+Philippines,Austria,92.0
+Philippines,Bangladesh,70.0
+Philippines,Belgium,76.0
+Philippines,Brazil,123.0
+Philippines,Canada,628.0
+Philippines,Chile,9.0
+Philippines,China,53792.0
+Philippines,"China, Hong Kong Special Administrative Region",196.0
+Philippines,Colombia,156.0
+Philippines,Egypt,33.0
+Philippines,France,197.0
+Philippines,Germany,704.0
+Philippines,Greece,19.0
+Philippines,India,2611.0
+Philippines,Indonesia,3752.0
+Philippines,Iran (Islamic Republic of),212.0
+Philippines,Iraq,18.0
+Philippines,Israel,59.0
+Philippines,Italy,207.0
+Philippines,Japan,2891.0
+Philippines,Jordan,182.0
+Philippines,Kuwait,47.0
+Philippines,Lebanon,30.0
+Philippines,Malaysia,245.0
+Philippines,Mexico,31.0
+Philippines,Nepal,74.0
+Philippines,Netherlands,82.0
+Philippines,New Zealand,117.0
+Philippines,Pakistan,262.0
+Philippines,Poland,12.0
+Philippines,Portugal,25.0
+Philippines,Puerto Rico,8.0
+Philippines,Republic of Korea,593.0
+Philippines,Romania,2.0
+Philippines,Russian Federation,23.0
+Philippines,Saudi Arabia,227.0
+Philippines,Spain,257.0
+Philippines,Sri Lanka,43.0
+Philippines,Sudan,17.0
+Philippines,Sweden,99.0
+Philippines,Switzerland,250.0
+Philippines,Syrian Arab Republic,19.0
+Philippines,Thailand,180.0
+Philippines,Turkey,202.0
+Philippines,United Arab Emirates,99.0
+Philippines,United States of America,17746.0
+Philippines,Viet Nam,18174.0
+Thailand,Australia,593.0
+Thailand,Bangladesh,725.0
+Thailand,Canada,917.0
+Thailand,China,58.0
+Thailand,France,1349.0
+Thailand,Germany,2551.0
+Thailand,India,3389.0
+Thailand,Indonesia,545.0
+Thailand,Italy,662.0
+Thailand,Japan,10091.0
+Thailand,Malaysia,1293.0
+Thailand,Nepal,5763.0
+Thailand,Netherlands,151.0
+Thailand,New Zealand,2439.0
+Thailand,Pakistan,1086.0
+Thailand,Philippines,1266.0
+Thailand,Portugal,53.0
+Thailand,Republic of Korea,469.0
+Thailand,Somalia,2.0
+Thailand,Sri Lanka,3781.0
+Thailand,Sweden,249.0
+Thailand,Switzerland,370.0
+Thailand,United States of America,1640.0
+Thailand,Viet Nam,18879.0
+Viet Nam,Australia,16.0
+Viet Nam,Bangladesh,225.0
+Viet Nam,Canada,26.0
+Viet Nam,China,612.0
+Viet Nam,France,21.0
+Viet Nam,India,116.0
+Viet Nam,Indonesia,793.0
+Viet Nam,Japan,124.0
+Viet Nam,Malaysia,13.0
+Viet Nam,Nepal,106.0
+Viet Nam,Pakistan,30.0
+Viet Nam,Philippines,12.0
+Viet Nam,Republic of Korea,25.0
+Viet Nam,Sri Lanka,46.0
+Viet Nam,Thailand,1218.0
+Viet Nam,United States of America,263.0
+Bangladesh,Brazil,552.0
+Bangladesh,China,140163.0
+Bangladesh,India,13339.0
+Bangladesh,Indonesia,70627.0
+Bangladesh,Japan,9042.0
+Bangladesh,Malaysia,92533.0
+Bangladesh,Nepal,9670.0
+Bangladesh,Thailand,15503.0
+Bangladesh,United States of America,28559.0
+Bangladesh,Viet Nam,40088.0
+India,Australia,3116.0
+India,Bangladesh,4375155.0
+India,Canada,6474.0
+India,China,18165.0
+India,France,5858.0
+India,Germany,5654.0
+India,Indonesia,1786.0
+India,Iran (Islamic Republic of),3051.0
+India,Iraq,1189.0
+India,Japan,903.0
+India,Kazakhstan,1408.0
+India,Kuwait,16860.0
+India,Malaysia,12295.0
+India,Nepal,518212.0
+India,Pakistan,1921278.0
+India,Portugal,454.0
+India,Russian Federation,3445.0
+India,Saudi Arabia,6058.0
+India,Sri Lanka,281720.0
+India,Turkey,343.0
+India,Uganda,2058.0
+India,United Arab Emirates,9940.0
+India,United States of America,5649.0
+India,Viet Nam,2832.0
+Iran (Islamic Republic of),Armenia,521.0
+Iran (Islamic Republic of),Azerbaijan,817.0
+Iran (Islamic Republic of),Iraq,1153969.0
+Iran (Islamic Republic of),Pakistan,10729.0
+Iran (Islamic Republic of),Turkey,277.0
+Nepal,Bangladesh,500.0
+Nepal,China,21906.0
+Nepal,India,369370.0
+Nepal,Pakistan,2371.0
+Nepal,Sri Lanka,78.0
+Pakistan,China,490.0
+Pakistan,India,2916548.0
+Pakistan,Indonesia,599.0
+Pakistan,Iran (Islamic Republic of),4108.0
+Pakistan,Iraq,894.0
+Pakistan,Sri Lanka,889.0
+Sri Lanka,Australia,51.0
+Sri Lanka,Bangladesh,7.0
+Sri Lanka,Canada,2.0
+Sri Lanka,China,37.0
+Sri Lanka,Egypt,1.0
+Sri Lanka,France,50.0
+Sri Lanka,Germany,21.0
+Sri Lanka,Greece,1.0
+Sri Lanka,India,39329.0
+Sri Lanka,Indonesia,3.0
+Sri Lanka,Iran (Islamic Republic of),1.0
+Sri Lanka,Italy,3.0
+Sri Lanka,Japan,9.0
+Sri Lanka,Jordan,3.0
+Sri Lanka,Kuwait,20.0
+Sri Lanka,Lebanon,8.0
+Sri Lanka,Malaysia,22.0
+Sri Lanka,Nepal,4.0
+Sri Lanka,New Zealand,1.0
+Sri Lanka,Pakistan,173.0
+Sri Lanka,Republic of Korea,7.0
+Sri Lanka,Russian Federation,1.0
+Sri Lanka,Saudi Arabia,15.0
+Sri Lanka,Sweden,29.0
+Sri Lanka,Switzerland,6.0
+Sri Lanka,Thailand,3.0
+Sri Lanka,United Arab Emirates,19.0
+Sri Lanka,United States of America,18.0
+Armenia,Azerbaijan,464459.0
+Armenia,Belarus,1280.0
+Armenia,Georgia,1646.0
+Armenia,Germany,660.0
+Armenia,Greece,5612.0
+Armenia,Iran (Islamic Republic of),9654.0
+Armenia,Kazakhstan,787.0
+Armenia,Lebanon,1129.0
+Armenia,Russian Federation,62218.0
+Armenia,Syrian Arab Republic,3225.0
+Armenia,Turkey,1956.0
+Armenia,Ukraine,10066.0
+Armenia,Uzbekistan,1150.0
+Azerbaijan,Armenia,202586.0
+Azerbaijan,Belarus,626.0
+Azerbaijan,Georgia,69766.0
+Azerbaijan,Germany,389.0
+Azerbaijan,Iran (Islamic Republic of),2088.0
+Azerbaijan,Kazakhstan,4940.0
+Azerbaijan,Kyrgyzstan,3487.0
+Azerbaijan,Republic of Moldova,386.0
+Azerbaijan,Russian Federation,39234.0
+Azerbaijan,Tajikistan,340.0
+Azerbaijan,Turkey,2894.0
+Azerbaijan,Ukraine,3842.0
+Azerbaijan,Uzbekistan,23232.0
+Georgia,Armenia,4039.0
+Georgia,Azerbaijan,7911.0
+Georgia,Belarus,16521.0
+Georgia,China,421.0
+Georgia,Germany,8348.0
+Georgia,Kazakhstan,21017.0
+Georgia,Kyrgyzstan,3360.0
+Georgia,Latvia,1382.0
+Georgia,Poland,3794.0
+Georgia,Republic of Korea,798.0
+Georgia,Republic of Moldova,4413.0
+Georgia,Romania,390.0
+Georgia,Russian Federation,191090.0
+Georgia,Tajikistan,3306.0
+Georgia,Turkey,455.0
+Georgia,Ukraine,46581.0
+Georgia,Uzbekistan,10078.0
+Iraq,Egypt,11075.0
+Iraq,India,179.0
+Iraq,Iran (Islamic Republic of),14976.0
+Iraq,Jordan,7970.0
+Iraq,Kuwait,309.0
+Iraq,Lebanon,1173.0
+Iraq,Morocco,451.0
+Iraq,Pakistan,525.0
+Iraq,Russian Federation,210.0
+Iraq,Saudi Arabia,519.0
+Iraq,Somalia,204.0
+Iraq,State of Palestine,14347.0
+Iraq,Sudan,2924.0
+Iraq,Syrian Arab Republic,4778.0
+Iraq,Turkey,938.0
+Iraq,United Arab Emirates,222.0
+Israel,Argentina,25526.0
+Israel,Australia,2102.0
+Israel,Austria,6373.0
+Israel,Azerbaijan,14696.0
+Israel,Belarus,33049.0
+Israel,Belgium,3657.0
+Israel,Brazil,5866.0
+Israel,Canada,4777.0
+Israel,Chile,2613.0
+Israel,China,1027.0
+Israel,Colombia,1155.0
+Israel,Egypt,21780.0
+Israel,Ethiopia,40595.0
+Israel,France,17904.0
+Israel,Georgia,25921.0
+Israel,Germany,26628.0
+Israel,Greece,1320.0
+Israel,India,16927.0
+Israel,Iran (Islamic Republic of),47785.0
+Israel,Iraq,74502.0
+Israel,Italy,4617.0
+Israel,Kazakhstan,6279.0
+Israel,Kyrgyzstan,1078.0
+Israel,Latvia,9479.0
+Israel,Lebanon,3924.0
+Israel,Mexico,1422.0
+Israel,Morocco,157029.0
+Israel,Netherlands,4337.0
+Israel,Poland,95566.0
+Israel,Republic of Moldova,28570.0
+Israel,Romania,128886.0
+Israel,Russian Federation,175938.0
+Israel,Spain,3129.0
+Israel,Sweden,1178.0
+Israel,Switzerland,2662.0
+Israel,Syrian Arab Republic,10963.0
+Israel,Tajikistan,4484.0
+Israel,Turkey,31449.0
+Israel,Ukraine,168081.0
+Israel,United States of America,47532.0
+Israel,Uzbekistan,31121.0
+Israel,Venezuela (Bolivarian Republic of),640.0
+Jordan,Armenia,26.0
+Jordan,Australia,188.0
+Jordan,Austria,78.0
+Jordan,Bangladesh,948.0
+Jordan,Belgium,33.0
+Jordan,Bosnia and Herzegovina,320.0
+Jordan,Brazil,101.0
+Jordan,Canada,241.0
+Jordan,China,192.0
+Jordan,"China, Hong Kong Special Administrative Region",1.0
+Jordan,Colombia,15.0
+Jordan,Croatia,19.0
+Jordan,Egypt,171413.0
+Jordan,Ethiopia,21.0
+Jordan,France,295.0
+Jordan,Germany,413.0
+Jordan,Greece,117.0
+Jordan,India,871.0
+Jordan,Indonesia,183.0
+Jordan,Iran (Islamic Republic of),119.0
+Jordan,Iraq,25773.0
+Jordan,Israel,6.0
+Jordan,Italy,518.0
+Jordan,Japan,143.0
+Jordan,Kazakhstan,3.0
+Jordan,Kuwait,233.0
+Jordan,Lebanon,3021.0
+Jordan,Malaysia,983.0
+Jordan,Morocco,398.0
+Jordan,Nepal,9.0
+Jordan,Netherlands,147.0
+Jordan,New Zealand,28.0
+Jordan,Pakistan,5168.0
+Jordan,Philippines,2245.0
+Jordan,Poland,85.0
+Jordan,Republic of Korea,96.0
+Jordan,Republic of Moldova,2.0
+Jordan,Romania,310.0
+Jordan,Russian Federation,581.0
+Jordan,Saudi Arabia,3495.0
+Jordan,Serbia,35.0
+Jordan,Somalia,24.0
+Jordan,Spain,282.0
+Jordan,Sri Lanka,11062.0
+Jordan,State of Palestine,851880.0
+Jordan,Sudan,1891.0
+Jordan,Sweden,82.0
+Jordan,Switzerland,53.0
+Jordan,Syrian Arab Republic,51557.0
+Jordan,Thailand,73.0
+Jordan,Turkey,957.0
+Jordan,Ukraine,45.0
+Jordan,United Arab Emirates,156.0
+Jordan,United States of America,1691.0
+Jordan,Venezuela (Bolivarian Republic of),45.0
+Kuwait,Bangladesh,126783.0
+Kuwait,Egypt,135880.0
+Kuwait,Ethiopia,2216.0
+Kuwait,France,355.0
+Kuwait,India,375183.0
+Kuwait,Indonesia,38147.0
+Kuwait,Jordan,21348.0
+Kuwait,Lebanon,4513.0
+Kuwait,Morocco,1594.0
+Kuwait,Nepal,1416.0
+Kuwait,Netherlands,1080.0
+Kuwait,Pakistan,129928.0
+Kuwait,Philippines,49207.0
+Kuwait,Saudi Arabia,380.0
+Kuwait,Somalia,2111.0
+Kuwait,Sri Lanka,36364.0
+Kuwait,State of Palestine,9497.0
+Kuwait,Sudan,29503.0
+Kuwait,Syrian Arab Republic,11021.0
+Kuwait,Thailand,1823.0
+Kuwait,Turkey,8007.0
+Kuwait,United Arab Emirates,4778.0
+Kuwait,United States of America,2808.0
+Lebanon,Bangladesh,433.0
+Lebanon,China,88.0
+Lebanon,Egypt,78308.0
+Lebanon,France,135.0
+Lebanon,Germany,189.0
+Lebanon,India,398.0
+Lebanon,Indonesia,84.0
+Lebanon,Iraq,11774.0
+Lebanon,Israel,3.0
+Lebanon,Jordan,1380.0
+Lebanon,Kuwait,106.0
+Lebanon,Morocco,182.0
+Lebanon,Pakistan,2361.0
+Lebanon,Philippines,1026.0
+Lebanon,Russian Federation,265.0
+Lebanon,Saudi Arabia,1597.0
+Lebanon,Sri Lanka,5054.0
+Lebanon,State of Palestine,389171.0
+Lebanon,Sudan,864.0
+Lebanon,Syrian Arab Republic,23553.0
+Lebanon,Turkey,437.0
+Lebanon,Ukraine,21.0
+Lebanon,United States of America,773.0
+Saudi Arabia,Bangladesh,479380.0
+Saudi Arabia,Egypt,357540.0
+Saudi Arabia,Ethiopia,61017.0
+Saudi Arabia,India,906468.0
+Saudi Arabia,Indonesia,635007.0
+Saudi Arabia,Iraq,42857.0
+Saudi Arabia,Jordan,90278.0
+Saudi Arabia,Lebanon,57203.0
+Saudi Arabia,Nepal,177661.0
+Saudi Arabia,Pakistan,556715.0
+Saudi Arabia,Philippines,239551.0
+Saudi Arabia,Sri Lanka,200579.0
+Saudi Arabia,Sudan,178769.0
+Saudi Arabia,Syrian Arab Republic,305838.0
+State of Palestine,Egypt,17920.0
+State of Palestine,Israel,98290.0
+State of Palestine,Jordan,55317.0
+State of Palestine,Kuwait,16702.0
+State of Palestine,Lebanon,2342.0
+State of Palestine,Saudi Arabia,21258.0
+State of Palestine,Syrian Arab Republic,5224.0
+State of Palestine,United Arab Emirates,10629.0
+State of Palestine,United States of America,8436.0
+Syrian Arab Republic,Iraq,3825.0
+Syrian Arab Republic,Somalia,200.0
+Syrian Arab Republic,State of Palestine,244707.0
+Turkey,Argentina,34.0
+Turkey,Armenia,192.0
+Turkey,Australia,2910.0
+Turkey,Austria,6979.0
+Turkey,Azerbaijan,4062.0
+Turkey,Bangladesh,79.0
+Turkey,Belarus,72.0
+Turkey,Belgium,4703.0
+Turkey,Bosnia and Herzegovina,6811.0
+Turkey,Brazil,83.0
+Turkey,Canada,345.0
+Turkey,Chile,10.0
+Turkey,China,529.0
+Turkey,"China, Hong Kong Special Administrative Region",14.0
+Turkey,Colombia,11.0
+Turkey,Croatia,53.0
+Turkey,Cuba,10.0
+Turkey,Egypt,2318.0
+Turkey,Ethiopia,23.0
+Turkey,France,10280.0
+Turkey,Georgia,1575.0
+Turkey,Germany,176820.0
+Turkey,Greece,101752.0
+Turkey,India,126.0
+Turkey,Indonesia,43.0
+Turkey,Iran (Islamic Republic of),23816.0
+Turkey,Iraq,33620.0
+Turkey,Israel,658.0
+Turkey,Italy,1958.0
+Turkey,Japan,972.0
+Turkey,Jordan,217.0
+Turkey,Kazakhstan,1209.0
+Turkey,Kuwait,69.0
+Turkey,Kyrgyzstan,423.0
+Turkey,Latvia,15.0
+Turkey,Lebanon,273.0
+Turkey,Malaysia,64.0
+Turkey,Mexico,37.0
+Turkey,Morocco,113.0
+Turkey,Netherlands,9916.0
+Turkey,New Zealand,70.0
+Turkey,Pakistan,275.0
+Turkey,Philippines,141.0
+Turkey,Poland,826.0
+Turkey,Portugal,54.0
+Turkey,Republic of Korea,124.0
+Turkey,Republic of Moldova,564.0
+Turkey,Romania,5018.0
+Turkey,Russian Federation,11430.0
+Turkey,Saudi Arabia,3344.0
+Turkey,Somalia,114.0
+Turkey,Spain,292.0
+Turkey,Sri Lanka,18.0
+Turkey,State of Palestine,768.0
+Turkey,Sudan,63.0
+Turkey,Sweden,1291.0
+Turkey,Switzerland,8109.0
+Turkey,Syrian Arab Republic,5247.0
+Turkey,Tajikistan,64.0
+Turkey,Thailand,35.0
+Turkey,Ukraine,1011.0
+Turkey,United Arab Emirates,3344.0
+Turkey,United States of America,12868.0
+Turkey,Uzbekistan,1992.0
+Turkey,Venezuela (Bolivarian Republic of),9.0
+Turkey,Viet Nam,7.0
+United Arab Emirates,Bangladesh,154869.0
+United Arab Emirates,Egypt,165980.0
+United Arab Emirates,Ethiopia,2708.0
+United Arab Emirates,France,434.0
+United Arab Emirates,India,458294.0
+United Arab Emirates,Indonesia,46598.0
+United Arab Emirates,Jordan,26078.0
+United Arab Emirates,Kuwait,13095.0
+United Arab Emirates,Lebanon,5513.0
+United Arab Emirates,Morocco,1948.0
+United Arab Emirates,Nepal,1730.0
+United Arab Emirates,Netherlands,1320.0
+United Arab Emirates,Pakistan,158710.0
+United Arab Emirates,Philippines,60107.0
+United Arab Emirates,Saudi Arabia,465.0
+United Arab Emirates,Somalia,2578.0
+United Arab Emirates,Sri Lanka,44420.0
+United Arab Emirates,State of Palestine,11602.0
+United Arab Emirates,Sudan,32088.0
+United Arab Emirates,Syrian Arab Republic,13462.0
+United Arab Emirates,Thailand,2228.0
+United Arab Emirates,Turkey,9781.0
+United Arab Emirates,United States of America,3431.0
+Belarus,Argentina,76.0
+Belarus,Armenia,6645.0
+Belarus,Australia,21.0
+Belarus,Austria,44.0
+Belarus,Azerbaijan,15651.0
+Belarus,Belgium,28.0
+Belarus,Brazil,69.0
+Belarus,Canada,85.0
+Belarus,Cuba,22.0
+Belarus,Ethiopia,11.0
+Belarus,Georgia,9868.0
+Belarus,Germany,32.0
+Belarus,Greece,164.0
+Belarus,India,24.0
+Belarus,Iran (Islamic Republic of),25.0
+Belarus,Israel,192.0
+Belarus,Italy,10.0
+Belarus,Jordan,13.0
+Belarus,Kazakhstan,81148.0
+Belarus,Kyrgyzstan,6071.0
+Belarus,Latvia,11085.0
+Belarus,Lebanon,32.0
+Belarus,Pakistan,24.0
+Belarus,Poland,235.0
+Belarus,Republic of Korea,22.0
+Belarus,Republic of Moldova,8826.0
+Belarus,Romania,10.0
+Belarus,Russian Federation,791522.0
+Belarus,Serbia,16.0
+Belarus,Spain,31.0
+Belarus,Sweden,190.0
+Belarus,Switzerland,22.0
+Belarus,Syrian Arab Republic,40.0
+Belarus,Tajikistan,6587.0
+Belarus,Turkey,11.0
+Belarus,Ukraine,261845.0
+Belarus,United Arab Emirates,15.0
+Belarus,United States of America,42.0
+Belarus,Uzbekistan,17154.0
+Belarus,Viet Nam,182.0
+Poland,Argentina,251.0
+Poland,Armenia,1181.0
+Poland,Australia,863.0
+Poland,Austria,6119.0
+Poland,Azerbaijan,356.0
+Poland,Bangladesh,60.0
+Poland,Belarus,148245.0
+Poland,Belgium,3969.0
+Poland,Bosnia and Herzegovina,4625.0
+Poland,Brazil,299.0
+Poland,Canada,2207.0
+Poland,Chile,33.0
+Poland,China,922.0
+Poland,Colombia,81.0
+Poland,Croatia,1142.0
+Poland,Cuba,261.0
+Poland,Egypt,289.0
+Poland,Ethiopia,68.0
+Poland,France,49150.0
+Poland,Georgia,460.0
+Poland,Germany,144229.0
+Poland,Greece,3964.0
+Poland,India,436.0
+Poland,Indonesia,62.0
+Poland,Iran (Islamic Republic of),197.0
+Poland,Iraq,562.0
+Poland,Israel,542.0
+Poland,Italy,6091.0
+Poland,Japan,326.0
+Poland,Jordan,223.0
+Poland,Kazakhstan,4778.0
+Poland,Kuwait,194.0
+Poland,Kyrgyzstan,106.0
+Poland,Latvia,3167.0
+Poland,Lebanon,467.0
+Poland,Malaysia,11.0
+Poland,Mali,35.0
+Poland,Mexico,165.0
+Poland,Morocco,221.0
+Poland,Mozambique,18.0
+Poland,Nepal,13.0
+Poland,Netherlands,1368.0
+Poland,New Zealand,71.0
+Poland,Pakistan,85.0
+Poland,Philippines,67.0
+Poland,Portugal,85.0
+Poland,Republic of Korea,53.0
+Poland,Republic of Moldova,467.0
+Poland,Romania,4748.0
+Poland,Russian Federation,76953.0
+Poland,Saudi Arabia,34.0
+Poland,Serbia,4743.0
+Poland,Spain,1577.0
+Poland,Sri Lanka,35.0
+Poland,Sudan,88.0
+Poland,Sweden,998.0
+Poland,Switzerland,718.0
+Poland,Syrian Arab Republic,785.0
+Poland,Tajikistan,85.0
+Poland,Thailand,53.0
+Poland,Turkey,641.0
+Poland,Uganda,61.0
+Poland,Ukraine,438692.0
+Poland,United Arab Emirates,118.0
+Poland,United States of America,12778.0
+Poland,Uzbekistan,498.0
+Poland,Venezuela (Bolivarian Republic of),67.0
+Poland,Viet Nam,2343.0
+Republic of Moldova,Azerbaijan,3750.0
+Republic of Moldova,Belarus,13665.0
+Republic of Moldova,Georgia,3550.0
+Republic of Moldova,Germany,427.0
+Republic of Moldova,Greece,38.0
+Republic of Moldova,Israel,20.0
+Republic of Moldova,Italy,116.0
+Republic of Moldova,Kazakhstan,20541.0
+Republic of Moldova,Poland,794.0
+Republic of Moldova,Portugal,403.0
+Republic of Moldova,Romania,5142.0
+Republic of Moldova,Russian Federation,227107.0
+Republic of Moldova,Turkey,87.0
+Republic of Moldova,Ukraine,245741.0
+Republic of Moldova,Uzbekistan,4025.0
+Romania,Armenia,1.0
+Romania,Austria,722.0
+Romania,Bangladesh,3.0
+Romania,Belgium,273.0
+Romania,Brazil,2.0
+Romania,China,605.0
+Romania,Cuba,1.0
+Romania,Egypt,7.0
+Romania,France,427.0
+Romania,Germany,1783.0
+Romania,Greece,4380.0
+Romania,Iran (Islamic Republic of),853.0
+Romania,Iraq,299.0
+Romania,Israel,262.0
+Romania,Italy,461.0
+Romania,Jordan,261.0
+Romania,Lebanon,306.0
+Romania,Mexico,4.0
+Romania,Morocco,4.0
+Romania,Netherlands,59.0
+Romania,Pakistan,1.0
+Romania,Poland,538.0
+Romania,Portugal,48.0
+Romania,Republic of Moldova,52248.0
+Romania,Russian Federation,7224.0
+Romania,Serbia,565.0
+Romania,Spain,106.0
+Romania,State of Palestine,7.0
+Romania,Sweden,177.0
+Romania,Switzerland,106.0
+Romania,Syrian Arab Republic,2087.0
+Romania,Turkey,878.0
+Romania,Ukraine,15695.0
+Romania,United States of America,705.0
+Romania,Venezuela (Bolivarian Republic of),3.0
+Romania,Viet Nam,4.0
+Russian Federation,Argentina,582.0
+Russian Federation,Armenia,535266.0
+Russian Federation,Australia,761.0
+Russian Federation,Austria,3776.0
+Russian Federation,Azerbaijan,936852.0
+Russian Federation,Bangladesh,1280.0
+Russian Federation,Belarus,809353.0
+Russian Federation,Belgium,859.0
+Russian Federation,Bosnia and Herzegovina,876.0
+Russian Federation,Brazil,577.0
+Russian Federation,Burkina Faso,525.0
+Russian Federation,Canada,394.0
+Russian Federation,Chile,638.0
+Russian Federation,China,67405.0
+Russian Federation,"China, Hong Kong Special Administrative Region",38.0
+Russian Federation,Colombia,336.0
+Russian Federation,Côte d'Ivoire,113.0
+Russian Federation,Croatia,365.0
+Russian Federation,Cuba,2689.0
+Russian Federation,Egypt,1499.0
+Russian Federation,Ethiopia,438.0
+Russian Federation,France,1474.0
+Russian Federation,Georgia,656888.0
+Russian Federation,Germany,144895.0
+Russian Federation,Greece,1997.0
+Russian Federation,India,9801.0
+Russian Federation,Indonesia,377.0
+Russian Federation,Iran (Islamic Republic of),3096.0
+Russian Federation,Iraq,1424.0
+Russian Federation,Israel,2842.0
+Russian Federation,Italy,1020.0
+Russian Federation,Japan,655.0
+Russian Federation,Jordan,1555.0
+Russian Federation,Kazakhstan,2349697.0
+Russian Federation,Kuwait,248.0
+Russian Federation,Kyrgyzstan,433625.0
+Russian Federation,Latvia,95730.0
+Russian Federation,Lebanon,2133.0
+Russian Federation,Malawi,12.0
+Russian Federation,Malaysia,557.0
+Russian Federation,Mali,196.0
+Russian Federation,Mexico,173.0
+Russian Federation,Morocco,1755.0
+Russian Federation,Mozambique,111.0
+Russian Federation,Nepal,573.0
+Russian Federation,Netherlands,371.0
+Russian Federation,New Zealand,196.0
+Russian Federation,Pakistan,1683.0
+Russian Federation,Philippines,190.0
+Russian Federation,Poland,31333.0
+Russian Federation,Portugal,129.0
+Russian Federation,Republic of Korea,2014.0
+Russian Federation,Republic of Moldova,292807.0
+Russian Federation,Romania,3936.0
+Russian Federation,Saudi Arabia,317.0
+Russian Federation,Somalia,129.0
+Russian Federation,Spain,840.0
+Russian Federation,Sri Lanka,1020.0
+Russian Federation,State of Palestine,1808.0
+Russian Federation,Sudan,588.0
+Russian Federation,Sweden,340.0
+Russian Federation,Switzerland,407.0
+Russian Federation,Syrian Arab Republic,5464.0
+Russian Federation,Tajikistan,424727.0
+Russian Federation,Thailand,75.0
+Russian Federation,Turkey,13032.0
+Russian Federation,Uganda,100.0
+Russian Federation,Ukraine,3301922.0
+Russian Federation,United Arab Emirates,283.0
+Russian Federation,United States of America,3077.0
+Russian Federation,Uzbekistan,890893.0
+Russian Federation,Venezuela (Bolivarian Republic of),371.0
+Russian Federation,Viet Nam,32251.0
+Ukraine,Armenia,35141.0
+Ukraine,Azerbaijan,81482.0
+Ukraine,Belarus,403448.0
+Ukraine,China,7924.0
+Ukraine,Georgia,76612.0
+Ukraine,Germany,1308.0
+Ukraine,India,4609.0
+Ukraine,Iran (Islamic Republic of),2580.0
+Ukraine,Israel,4532.0
+Ukraine,Jordan,4486.0
+Ukraine,Kazakhstan,330947.0
+Ukraine,Kyrgyzstan,37304.0
+Ukraine,Latvia,20185.0
+Ukraine,Lebanon,2132.0
+Ukraine,Morocco,2100.0
+Ukraine,Poland,3718.0
+Ukraine,Republic of Moldova,180029.0
+Ukraine,Russian Federation,5018098.0
+Ukraine,State of Palestine,1828.0
+Ukraine,Syrian Arab Republic,4494.0
+Ukraine,Tajikistan,34861.0
+Ukraine,Turkey,1637.0
+Ukraine,United States of America,3308.0
+Ukraine,Uzbekistan,131997.0
+Ukraine,Viet Nam,14964.0
+Latvia,Argentina,9.0
+Latvia,Armenia,1552.0
+Latvia,Australia,45.0
+Latvia,Austria,50.0
+Latvia,Azerbaijan,1399.0
+Latvia,Bangladesh,3.0
+Latvia,Belarus,60530.0
+Latvia,Belgium,14.0
+Latvia,Bosnia and Herzegovina,2.0
+Latvia,Brazil,8.0
+Latvia,Canada,42.0
+Latvia,Chile,1.0
+Latvia,China,24.0
+Latvia,Colombia,2.0
+Latvia,Côte d'Ivoire,1.0
+Latvia,Croatia,4.0
+Latvia,Cuba,21.0
+Latvia,Egypt,5.0
+Latvia,France,26.0
+Latvia,Georgia,697.0
+Latvia,Germany,1913.0
+Latvia,Greece,326.0
+Latvia,India,35.0
+Latvia,Indonesia,2.0
+Latvia,Iran (Islamic Republic of),15.0
+Latvia,Iraq,3.0
+Latvia,Israel,21.0
+Latvia,Italy,16.0
+Latvia,Japan,4.0
+Latvia,Jordan,3.0
+Latvia,Kazakhstan,528.0
+Latvia,Kuwait,1.0
+Latvia,Kyrgyzstan,593.0
+Latvia,Lebanon,45.0
+Latvia,Malawi,1.0
+Latvia,Malaysia,7.0
+Latvia,Mali,2.0
+Latvia,Mexico,6.0
+Latvia,Morocco,3.0
+Latvia,Nepal,1.0
+Latvia,Netherlands,16.0
+Latvia,New Zealand,5.0
+Latvia,Pakistan,16.0
+Latvia,Philippines,1.0
+Latvia,Poland,30550.0
+Latvia,Portugal,1.0
+Latvia,Republic of Korea,9.0
+Latvia,Republic of Moldova,1629.0
+Latvia,Romania,3562.0
+Latvia,Russian Federation,473207.0
+Latvia,Serbia,17.0
+Latvia,Spain,18.0
+Latvia,Sri Lanka,31.0
+Latvia,Sudan,1.0
+Latvia,Sweden,128.0
+Latvia,Switzerland,11.0
+Latvia,Syrian Arab Republic,5.0
+Latvia,Tajikistan,47.0
+Latvia,Thailand,1.0
+Latvia,Turkey,12.0
+Latvia,Uganda,1.0
+Latvia,Ukraine,46572.0
+Latvia,United Arab Emirates,1.0
+Latvia,United States of America,167.0
+Latvia,Uzbekistan,309.0
+Latvia,Venezuela (Bolivarian Republic of),6.0
+Latvia,Viet Nam,3.0
+Sweden,Argentina,1913.0
+Sweden,Armenia,267.0
+Sweden,Australia,1760.0
+Sweden,Austria,4731.0
+Sweden,Azerbaijan,148.0
+Sweden,Bangladesh,2307.0
+Sweden,Belarus,352.0
+Sweden,Belgium,943.0
+Sweden,Bosnia and Herzegovina,40488.0
+Sweden,Brazil,2747.0
+Sweden,Burkina Faso,26.0
+Sweden,Canada,1791.0
+Sweden,Chile,21091.0
+Sweden,China,6920.0
+Sweden,"China, Hong Kong Special Administrative Region",440.0
+Sweden,Colombia,5749.0
+Sweden,Côte d'Ivoire,247.0
+Sweden,Croatia,4108.0
+Sweden,Cuba,1170.0
+Sweden,Egypt,1638.0
+Sweden,El Salvador,1832.0
+Sweden,Ethiopia,9356.0
+Sweden,France,4401.0
+Sweden,Georgia,103.0
+Sweden,Germany,29981.0
+Sweden,Greece,8526.0
+Sweden,India,8730.0
+Sweden,Indonesia,1276.0
+Sweden,Iran (Islamic Republic of),40154.0
+Sweden,Iraq,38795.0
+Sweden,Israel,1192.0
+Sweden,Italy,4979.0
+Sweden,Japan,1793.0
+Sweden,Jordan,839.0
+Sweden,Kazakhstan,135.0
+Sweden,Kuwait,635.0
+Sweden,Kyrgyzstan,36.0
+Sweden,Latvia,1811.0
+Sweden,Lebanon,15745.0
+Sweden,Malawi,31.0
+Sweden,Malaysia,755.0
+Sweden,Mali,40.0
+Sweden,Mexico,847.0
+Sweden,Morocco,3529.0
+Sweden,Mozambique,154.0
+Sweden,Nepal,121.0
+Sweden,Netherlands,3561.0
+Sweden,New Zealand,499.0
+Sweden,Pakistan,2435.0
+Sweden,Philippines,4290.0
+Sweden,Poland,31527.0
+Sweden,Portugal,1975.0
+Sweden,Republic of Korea,7205.0
+Sweden,Republic of Moldova,58.0
+Sweden,Romania,9253.0
+Sweden,Russian Federation,5125.0
+Sweden,Saudi Arabia,656.0
+Sweden,Somalia,10279.0
+Sweden,Spain,3990.0
+Sweden,Sri Lanka,4599.0
+Sweden,State of Palestine,799.0
+Sweden,Sudan,557.0
+Sweden,Switzerland,1877.0
+Sweden,Syrian Arab Republic,11128.0
+Sweden,Tajikistan,51.0
+Sweden,Thailand,8135.0
+Sweden,Turkey,25061.0
+Sweden,Uganda,1880.0
+Sweden,Ukraine,1146.0
+Sweden,United Arab Emirates,275.0
+Sweden,United States of America,11325.0
+Sweden,Uzbekistan,121.0
+Sweden,Venezuela (Bolivarian Republic of),352.0
+Sweden,Viet Nam,8563.0
+Bosnia and Herzegovina,Austria,310.0
+Bosnia and Herzegovina,Croatia,21218.0
+Bosnia and Herzegovina,France,259.0
+Bosnia and Herzegovina,Germany,816.0
+Bosnia and Herzegovina,Italy,165.0
+Bosnia and Herzegovina,Romania,624.0
+Bosnia and Herzegovina,Russian Federation,271.0
+Bosnia and Herzegovina,Serbia,16974.0
+Croatia,Argentina,143.0
+Croatia,Australia,694.0
+Croatia,Austria,1265.0
+Croatia,Belgium,192.0
+Croatia,Bosnia and Herzegovina,312821.0
+Croatia,Brazil,122.0
+Croatia,Canada,473.0
+Croatia,Chile,122.0
+Croatia,France,831.0
+Croatia,Germany,5148.0
+Croatia,Italy,2065.0
+Croatia,Netherlands,232.0
+Croatia,New Zealand,82.0
+Croatia,Poland,655.0
+Croatia,Sweden,279.0
+Croatia,Switzerland,465.0
+Croatia,United States of America,1187.0
+Greece,Argentina,641.0
+Greece,Armenia,12148.0
+Greece,Australia,19643.0
+Greece,Austria,3523.0
+Greece,Azerbaijan,171.0
+Greece,Bangladesh,7665.0
+Greece,Belarus,592.0
+Greece,Belgium,5284.0
+Greece,Bosnia and Herzegovina,487.0
+Greece,Brazil,1460.0
+Greece,Burkina Faso,5.0
+Greece,Canada,14677.0
+Greece,Chile,783.0
+Greece,China,329.0
+Greece,"China, Hong Kong Special Administrative Region",30.0
+Greece,Colombia,442.0
+Greece,Côte d'Ivoire,117.0
+Greece,Croatia,466.0
+Greece,Cuba,194.0
+Greece,Egypt,12485.0
+Greece,El Salvador,18.0
+Greece,Ethiopia,3422.0
+Greece,France,10626.0
+Greece,Georgia,36031.0
+Greece,Germany,26527.0
+Greece,India,5351.0
+Greece,Indonesia,195.0
+Greece,Iran (Islamic Republic of),2645.0
+Greece,Iraq,6631.0
+Greece,Israel,1413.0
+Greece,Italy,12933.0
+Greece,Japan,1185.0
+Greece,Jordan,2473.0
+Greece,Kazakhstan,3531.0
+Greece,Kuwait,29.0
+Greece,Kyrgyzstan,74.0
+Greece,Latvia,75.0
+Greece,Lebanon,5775.0
+Greece,Malaysia,63.0
+Greece,Mali,15.0
+Greece,Mexico,379.0
+Greece,Morocco,762.0
+Greece,Mozambique,39.0
+Greece,Nepal,29.0
+Greece,Netherlands,5508.0
+Greece,New Zealand,567.0
+Greece,Pakistan,5947.0
+Greece,Philippines,11217.0
+Greece,Poland,29946.0
+Greece,Portugal,731.0
+Greece,Puerto Rico,18.0
+Greece,Republic of Korea,15.0
+Greece,Republic of Moldova,9177.0
+Greece,Romania,5983.0
+Greece,Russian Federation,28345.0
+Greece,Saudi Arabia,532.0
+Greece,Somalia,44.0
+Greece,Spain,2586.0
+Greece,Sri Lanka,1344.0
+Greece,State of Palestine,389.0
+Greece,Sudan,1141.0
+Greece,Sweden,3364.0
+Greece,Switzerland,2747.0
+Greece,Syrian Arab Republic,6547.0
+Greece,Tajikistan,15.0
+Greece,Thailand,326.0
+Greece,Turkey,34502.0
+Greece,Uganda,107.0
+Greece,Ukraine,189.0
+Greece,United Arab Emirates,17.0
+Greece,United States of America,43336.0
+Greece,Uzbekistan,1284.0
+Greece,Venezuela (Bolivarian Republic of),585.0
+Greece,Viet Nam,713.0
+Italy,Argentina,31345.0
+Italy,Armenia,25.0
+Italy,Australia,8059.0
+Italy,Austria,16037.0
+Italy,Azerbaijan,6.0
+Italy,Bangladesh,5421.0
+Italy,Belarus,93.0
+Italy,Belgium,14298.0
+Italy,Bosnia and Herzegovina,4034.0
+Italy,Brazil,25441.0
+Italy,Burkina Faso,381.0
+Italy,Canada,10188.0
+Italy,Chile,8674.0
+Italy,China,32172.0
+Italy,Colombia,9633.0
+Italy,Côte d'Ivoire,1324.0
+Italy,Croatia,6648.0
+Italy,Cuba,1444.0
+Italy,Egypt,40045.0
+Italy,El Salvador,724.0
+Italy,Ethiopia,16703.0
+Italy,France,66902.0
+Italy,Georgia,11.0
+Italy,Germany,96165.0
+Italy,Greece,19876.0
+Italy,India,3413.0
+Italy,Indonesia,166.0
+Italy,Iran (Islamic Republic of),19096.0
+Italy,Iraq,176.0
+Italy,Israel,7287.0
+Italy,Japan,13179.0
+Italy,Jordan,5005.0
+Italy,Kazakhstan,50.0
+Italy,Kuwait,49.0
+Italy,Kyrgyzstan,3.0
+Italy,Latvia,38.0
+Italy,Lebanon,9128.0
+Italy,Malawi,8.0
+Italy,Malaysia,67.0
+Italy,Mali,43.0
+Italy,Mexico,4331.0
+Italy,Morocco,169285.0
+Italy,Mozambique,58.0
+Italy,Nepal,11.0
+Italy,Netherlands,17068.0
+Italy,New Zealand,88.0
+Italy,Pakistan,6808.0
+Italy,Philippines,65197.0
+Italy,Poland,24516.0
+Italy,Portugal,6791.0
+Italy,Republic of Korea,630.0
+Italy,Republic of Moldova,84.0
+Italy,Romania,40066.0
+Italy,Russian Federation,7359.0
+Italy,Saudi Arabia,17.0
+Italy,Serbia,17845.0
+Italy,Somalia,11363.0
+Italy,Spain,26557.0
+Italy,Sri Lanka,19974.0
+Italy,State of Palestine,55.0
+Italy,Sudan,47.0
+Italy,Sweden,5968.0
+Italy,Switzerland,43544.0
+Italy,Syrian Arab Republic,527.0
+Italy,Tajikistan,7.0
+Italy,Thailand,568.0
+Italy,Turkey,7575.0
+Italy,Uganda,53.0
+Italy,Ukraine,206.0
+Italy,United Arab Emirates,2.0
+Italy,United States of America,63755.0
+Italy,Uzbekistan,191.0
+Italy,Venezuela (Bolivarian Republic of),9773.0
+Italy,Viet Nam,636.0
+Portugal,Argentina,303.0
+Portugal,Armenia,16.0
+Portugal,Australia,348.0
+Portugal,Austria,113.0
+Portugal,Azerbaijan,2.0
+Portugal,Bangladesh,76.0
+Portugal,Belarus,38.0
+Portugal,Belgium,1464.0
+Portugal,Bosnia and Herzegovina,13.0
+Portugal,Brazil,23722.0
+Portugal,Canada,4262.0
+Portugal,Chile,55.0
+Portugal,China,673.0
+Portugal,"China, Hong Kong Special Administrative Region",27.0
+Portugal,Colombia,107.0
+Portugal,Côte d'Ivoire,27.0
+Portugal,Croatia,27.0
+Portugal,Cuba,116.0
+Portugal,Egypt,30.0
+Portugal,El Salvador,6.0
+Portugal,Ethiopia,3.0
+Portugal,France,58434.0
+Portugal,Georgia,40.0
+Portugal,Germany,16069.0
+Portugal,Greece,42.0
+Portugal,India,1939.0
+Portugal,Indonesia,28.0
+Portugal,Iran (Islamic Republic of),52.0
+Portugal,Iraq,16.0
+Portugal,Israel,28.0
+Portugal,Italy,985.0
+Portugal,Japan,81.0
+Portugal,Jordan,3.0
+Portugal,Kazakhstan,27.0
+Portugal,Latvia,20.0
+Portugal,Lebanon,17.0
+Portugal,Malawi,55.0
+Portugal,Malaysia,10.0
+Portugal,Mali,12.0
+Portugal,Mexico,62.0
+Portugal,Morocco,395.0
+Portugal,Mozambique,74609.0
+Portugal,Nepal,9.0
+Portugal,Netherlands,1823.0
+Portugal,New Zealand,13.0
+Portugal,Pakistan,250.0
+Portugal,Philippines,74.0
+Portugal,Poland,104.0
+Portugal,Republic of Korea,21.0
+Portugal,Republic of Moldova,887.0
+Portugal,Romania,818.0
+Portugal,Russian Federation,680.0
+Portugal,Serbia,46.0
+Portugal,Spain,11027.0
+Portugal,Sri Lanka,3.0
+Portugal,Sweden,216.0
+Portugal,Switzerland,3766.0
+Portugal,Syrian Arab Republic,10.0
+Portugal,Thailand,18.0
+Portugal,Turkey,31.0
+Portugal,Uganda,17.0
+Portugal,Ukraine,3196.0
+Portugal,United States of America,5467.0
+Portugal,Uzbekistan,5.0
+Portugal,Venezuela (Bolivarian Republic of),14959.0
+Portugal,Viet Nam,5.0
+Serbia,Argentina,5.0
+Serbia,Armenia,19.0
+Serbia,Australia,82.0
+Serbia,Austria,860.0
+Serbia,Belarus,16.0
+Serbia,Belgium,13.0
+Serbia,Bosnia and Herzegovina,42141.0
+Serbia,Brazil,5.0
+Serbia,Canada,1.0
+Serbia,China,216.0
+Serbia,Croatia,35548.0
+Serbia,Cuba,3.0
+Serbia,Egypt,9.0
+Serbia,France,10.0
+Serbia,Georgia,5.0
+Serbia,Germany,31.0
+Serbia,Greece,112.0
+Serbia,India,36.0
+Serbia,Indonesia,3.0
+Serbia,Iran (Islamic Republic of),7.0
+Serbia,Iraq,21.0
+Serbia,Israel,13.0
+Serbia,Italy,51.0
+Serbia,Japan,4.0
+Serbia,Jordan,12.0
+Serbia,Kazakhstan,11.0
+Serbia,Kuwait,8.0
+Serbia,Lebanon,5.0
+Serbia,Mexico,2.0
+Serbia,Morocco,3.0
+Serbia,Netherlands,92.0
+Serbia,New Zealand,2.0
+Serbia,Philippines,5.0
+Serbia,Poland,81.0
+Serbia,Portugal,4.0
+Serbia,Republic of Korea,2.0
+Serbia,Republic of Moldova,28.0
+Serbia,Romania,443.0
+Serbia,Russian Federation,361.0
+Serbia,Spain,19.0
+Serbia,State of Palestine,9.0
+Serbia,Sweden,146.0
+Serbia,Switzerland,350.0
+Serbia,Syrian Arab Republic,14.0
+Serbia,Turkey,47.0
+Serbia,Ukraine,156.0
+Serbia,United Arab Emirates,2.0
+Serbia,United States of America,157.0
+Serbia,Uzbekistan,9.0
+Serbia,Venezuela (Bolivarian Republic of),4.0
+Spain,Argentina,42923.0
+Spain,Armenia,282.0
+Spain,Australia,2358.0
+Spain,Austria,2259.0
+Spain,Azerbaijan,35.0
+Spain,Bangladesh,248.0
+Spain,Belarus,54.0
+Spain,Belgium,16881.0
+Spain,Bosnia and Herzegovina,643.0
+Spain,Brazil,13454.0
+Spain,Burkina Faso,96.0
+Spain,Canada,2236.0
+Spain,Chile,11887.0
+Spain,China,8432.0
+Spain,Colombia,12548.0
+Spain,Côte d'Ivoire,152.0
+Spain,Croatia,218.0
+Spain,Cuba,21854.0
+Spain,Egypt,1040.0
+Spain,El Salvador,1195.0
+Spain,Ethiopia,118.0
+Spain,France,100111.0
+Spain,Georgia,102.0
+Spain,Germany,80772.0
+Spain,Greece,639.0
+Spain,India,4147.0
+Spain,Indonesia,595.0
+Spain,Iran (Islamic Republic of),1771.0
+Spain,Iraq,638.0
+Spain,Israel,656.0
+Spain,Italy,12204.0
+Spain,Japan,1640.0
+Spain,Jordan,910.0
+Spain,Kazakhstan,8.0
+Spain,Kuwait,41.0
+Spain,Kyrgyzstan,17.0
+Spain,Latvia,50.0
+Spain,Lebanon,1282.0
+Spain,Malawi,3.0
+Spain,Malaysia,41.0
+Spain,Mali,351.0
+Spain,Mexico,9649.0
+Spain,Morocco,133341.0
+Spain,Mozambique,101.0
+Spain,Nepal,45.0
+Spain,Netherlands,13912.0
+Spain,New Zealand,128.0
+Spain,Pakistan,2213.0
+Spain,Philippines,8682.0
+Spain,Poland,4206.0
+Spain,Portugal,35909.0
+Spain,Republic of Korea,1257.0
+Spain,Republic of Moldova,17.0
+Spain,Romania,2145.0
+Spain,Russian Federation,3120.0
+Spain,Saudi Arabia,157.0
+Spain,Somalia,18.0
+Spain,Sri Lanka,45.0
+Spain,Sudan,36.0
+Spain,Sweden,5755.0
+Spain,Switzerland,32884.0
+Spain,Syrian Arab Republic,1927.0
+Spain,Tajikistan,1.0
+Spain,Thailand,271.0
+Spain,Turkey,454.0
+Spain,Uganda,11.0
+Spain,Ukraine,408.0
+Spain,United Arab Emirates,14.0
+Spain,United States of America,12187.0
+Spain,Uzbekistan,27.0
+Spain,Venezuela (Bolivarian Republic of),32469.0
+Spain,Viet Nam,363.0
+Austria,Argentina,839.0
+Austria,Armenia,1681.0
+Austria,Australia,1371.0
+Austria,Azerbaijan,592.0
+Austria,Bangladesh,1508.0
+Austria,Belarus,918.0
+Austria,Belgium,1418.0
+Austria,Bosnia and Herzegovina,92349.0
+Austria,Brazil,2857.0
+Austria,Burkina Faso,67.0
+Austria,Canada,1402.0
+Austria,Chile,693.0
+Austria,China,9703.0
+Austria,"China, Hong Kong Special Administrative Region",154.0
+Austria,Colombia,864.0
+Austria,Côte d'Ivoire,118.0
+Austria,Croatia,43774.0
+Austria,Cuba,485.0
+Austria,Egypt,8202.0
+Austria,El Salvador,38.0
+Austria,Ethiopia,703.0
+Austria,France,4939.0
+Austria,Georgia,1827.0
+Austria,Germany,100832.0
+Austria,Greece,2205.0
+Austria,India,7478.0
+Austria,Indonesia,669.0
+Austria,Iran (Islamic Republic of),8535.0
+Austria,Iraq,3043.0
+Austria,Israel,1412.0
+Austria,Italy,18566.0
+Austria,Japan,1636.0
+Austria,Jordan,412.0
+Austria,Kazakhstan,608.0
+Austria,Kuwait,140.0
+Austria,Kyrgyzstan,357.0
+Austria,Latvia,445.0
+Austria,Lebanon,1015.0
+Austria,Malawi,21.0
+Austria,Malaysia,266.0
+Austria,Mali,54.0
+Austria,Mexico,832.0
+Austria,Morocco,1061.0
+Austria,Mozambique,37.0
+Austria,Nepal,323.0
+Austria,Netherlands,4668.0
+Austria,New Zealand,244.0
+Austria,Pakistan,2651.0
+Austria,Philippines,7633.0
+Austria,Poland,33851.0
+Austria,Portugal,949.0
+Austria,Puerto Rico,3.0
+Austria,Republic of Moldova,980.0
+Austria,Romania,24968.0
+Austria,Russian Federation,17059.0
+Austria,Saudi Arabia,263.0
+Austria,Serbia,107506.0
+Austria,Somalia,670.0
+Austria,Spain,2271.0
+Austria,Sri Lanka,540.0
+Austria,State of Palestine,152.0
+Austria,Sudan,350.0
+Austria,Sweden,1956.0
+Austria,Switzerland,8704.0
+Austria,Syrian Arab Republic,1828.0
+Austria,Tajikistan,157.0
+Austria,Thailand,3088.0
+Austria,Turkey,88108.0
+Austria,Uganda,150.0
+Austria,Ukraine,4534.0
+Austria,United Arab Emirates,97.0
+Austria,United States of America,6088.0
+Austria,Uzbekistan,415.0
+Austria,Venezuela (Bolivarian Republic of),504.0
+Austria,Viet Nam,1842.0
+Belgium,Argentina,276.0
+Belgium,Armenia,45.0
+Belgium,Australia,353.0
+Belgium,Austria,1010.0
+Belgium,Azerbaijan,45.0
+Belgium,Bangladesh,268.0
+Belgium,Belarus,581.0
+Belgium,Bosnia and Herzegovina,1966.0
+Belgium,Brazil,895.0
+Belgium,Burkina Faso,294.0
+Belgium,Canada,1526.0
+Belgium,Chile,1178.0
+Belgium,China,2683.0
+Belgium,Colombia,564.0
+Belgium,Côte d'Ivoire,330.0
+Belgium,Croatia,361.0
+Belgium,Cuba,144.0
+Belgium,Egypt,630.0
+Belgium,El Salvador,68.0
+Belgium,Ethiopia,989.0
+Belgium,France,90212.0
+Belgium,Georgia,1171.0
+Belgium,Germany,26386.0
+Belgium,Greece,20270.0
+Belgium,India,2419.0
+Belgium,Indonesia,639.0
+Belgium,Iran (Islamic Republic of),1645.0
+Belgium,Iraq,45.0
+Belgium,Israel,1692.0
+Belgium,Italy,242108.0
+Belgium,Japan,2808.0
+Belgium,Jordan,203.0
+Belgium,Kazakhstan,45.0
+Belgium,Kuwait,7.0
+Belgium,Kyrgyzstan,45.0
+Belgium,Latvia,106.0
+Belgium,Lebanon,1528.0
+Belgium,Malawi,13.0
+Belgium,Malaysia,190.0
+Belgium,Mali,144.0
+Belgium,Mexico,828.0
+Belgium,Morocco,135422.0
+Belgium,Mozambique,21.0
+Belgium,Nepal,45.0
+Belgium,Netherlands,61047.0
+Belgium,New Zealand,125.0
+Belgium,Pakistan,1647.0
+Belgium,Philippines,3007.0
+Belgium,Poland,4588.0
+Belgium,Portugal,14810.0
+Belgium,Republic of Korea,45.0
+Belgium,Republic of Moldova,173.0
+Belgium,Romania,2261.0
+Belgium,Russian Federation,530.0
+Belgium,Saudi Arabia,22.0
+Belgium,Serbia,5417.0
+Belgium,Somalia,989.0
+Belgium,Spain,51265.0
+Belgium,Sri Lanka,124.0
+Belgium,State of Palestine,13.0
+Belgium,Sudan,110.0
+Belgium,Sweden,1812.0
+Belgium,Switzerland,2347.0
+Belgium,Syrian Arab Republic,699.0
+Belgium,Tajikistan,13.0
+Belgium,Thailand,1723.0
+Belgium,Turkey,80005.0
+Belgium,Uganda,96.0
+Belgium,Ukraine,2298.0
+Belgium,United States of America,11241.0
+Belgium,Uzbekistan,45.0
+Belgium,Venezuela (Bolivarian Republic of),204.0
+Belgium,Viet Nam,395.0
+France,Argentina,10137.0
+France,Armenia,6547.0
+France,Australia,3931.0
+France,Austria,11675.0
+France,Azerbaijan,400.0
+France,Bangladesh,2198.0
+France,Belarus,1126.0
+France,Belgium,127976.0
+France,Bosnia and Herzegovina,8357.0
+France,Brazil,20435.0
+France,Burkina Faso,3831.0
+France,Canada,16520.0
+France,Chile,13207.0
+France,China,41681.0
+France,"China, Hong Kong Special Administrative Region",2227.0
+France,Colombia,15050.0
+France,Côte d'Ivoire,40942.0
+France,Croatia,10463.0
+France,Cuba,2031.0
+France,Egypt,22453.0
+France,El Salvador,999.0
+France,Ethiopia,3850.0
+France,Georgia,1337.0
+France,Germany,171594.0
+France,Greece,13918.0
+France,India,25817.0
+France,Indonesia,3852.0
+France,Iran (Islamic Republic of),23359.0
+France,Iraq,4614.0
+France,Israel,5866.0
+France,Italy,521793.0
+France,Japan,18064.0
+France,Jordan,940.0
+France,Kazakhstan,436.0
+France,Kuwait,680.0
+France,Kyrgyzstan,103.0
+France,Latvia,1310.0
+France,Lebanon,38599.0
+France,Malawi,77.0
+France,Malaysia,1901.0
+France,Mali,49299.0
+France,Mexico,6305.0
+France,Morocco,713987.0
+France,Mozambique,1048.0
+France,Nepal,707.0
+France,Netherlands,34420.0
+France,New Zealand,1221.0
+France,Pakistan,15579.0
+France,Philippines,7979.0
+France,Poland,135061.0
+France,Portugal,781382.0
+France,Puerto Rico,290.0
+France,Republic of Korea,18230.0
+France,Republic of Moldova,861.0
+France,Romania,31928.0
+France,Russian Federation,21377.0
+France,Saudi Arabia,1246.0
+France,Serbia,1898.0
+France,Somalia,1485.0
+France,Spain,433748.0
+France,Sri Lanka,33041.0
+France,State of Palestine,850.0
+France,Sudan,1132.0
+France,Sweden,10606.0
+France,Switzerland,60882.0
+France,Syrian Arab Republic,13644.0
+France,Tajikistan,30.0
+France,Thailand,12071.0
+France,Turkey,241148.0
+France,Uganda,421.0
+France,Ukraine,7869.0
+France,United Arab Emirates,266.0
+France,United States of America,40260.0
+France,Uzbekistan,303.0
+France,Venezuela (Bolivarian Republic of),3253.0
+France,Viet Nam,99095.0
+Germany,Argentina,4499.0
+Germany,Armenia,5581.0
+Germany,Australia,6205.0
+Germany,Austria,189349.0
+Germany,Azerbaijan,600.0
+Germany,Bangladesh,4767.0
+Germany,Belarus,1190.0
+Germany,Belgium,21902.0
+Germany,Bosnia and Herzegovina,108349.0
+Germany,Brazil,11446.0
+Germany,Burkina Faso,563.0
+Germany,Canada,9241.0
+Germany,Chile,6888.0
+Germany,China,19834.0
+Germany,Colombia,4218.0
+Germany,Côte d'Ivoire,737.0
+Germany,Croatia,150313.0
+Germany,Cuba,2734.0
+Germany,Egypt,10932.0
+Germany,El Salvador,524.0
+Germany,Ethiopia,19612.0
+Germany,France,89386.0
+Germany,Georgia,1410.0
+Germany,Greece,337546.0
+Germany,India,31877.0
+Germany,Indonesia,8819.0
+Germany,Iran (Islamic Republic of),95723.0
+Germany,Iraq,6844.0
+Germany,Israel,9659.0
+Germany,Italy,486516.0
+Germany,Japan,24560.0
+Germany,Jordan,12527.0
+Germany,Kazakhstan,10199.0
+Germany,Kyrgyzstan,199.0
+Germany,Latvia,3143.0
+Germany,Lebanon,45648.0
+Germany,Malaysia,2616.0
+Germany,Mali,634.0
+Germany,Mexico,3437.0
+Germany,Morocco,72631.0
+Germany,Nepal,867.0
+Germany,Netherlands,116092.0
+Germany,New Zealand,916.0
+Germany,Pakistan,26620.0
+Germany,Philippines,22895.0
+Germany,Poland,248610.0
+Germany,Portugal,92782.0
+Germany,Republic of Korea,20119.0
+Germany,Republic of Moldova,1218.0
+Germany,Romania,176920.0
+Germany,Russian Federation,77318.0
+Germany,Saudi Arabia,1003.0
+Germany,Serbia,428334.0
+Germany,Somalia,5957.0
+Germany,Spain,142457.0
+Germany,Sri Lanka,38618.0
+Germany,Sweden,13195.0
+Germany,Switzerland,33253.0
+Germany,Syrian Arab Republic,15330.0
+Germany,Tajikistan,236.0
+Germany,Thailand,16629.0
+Germany,Turkey,1586121.0
+Germany,Uganda,1013.0
+Germany,Ukraine,16108.0
+Germany,United States of America,99835.0
+Germany,Uzbekistan,2864.0
+Germany,Venezuela (Bolivarian Republic of),1662.0
+Germany,Viet Nam,69594.0
+Netherlands,Argentina,1614.0
+Netherlands,Armenia,43.0
+Netherlands,Australia,7853.0
+Netherlands,Austria,6902.0
+Netherlands,Azerbaijan,40.0
+Netherlands,Bangladesh,401.0
+Netherlands,Belarus,14.0
+Netherlands,Belgium,41730.0
+Netherlands,Bosnia and Herzegovina,131.0
+Netherlands,Brazil,3820.0
+Netherlands,Burkina Faso,91.0
+Netherlands,Canada,6485.0
+Netherlands,Chile,2655.0
+Netherlands,China,20779.0
+Netherlands,Colombia,4915.0
+Netherlands,Côte d'Ivoire,177.0
+Netherlands,Croatia,38.0
+Netherlands,Cuba,313.0
+Netherlands,Egypt,4725.0
+Netherlands,El Salvador,134.0
+Netherlands,Ethiopia,3852.0
+Netherlands,France,13064.0
+Netherlands,Georgia,32.0
+Netherlands,Germany,127898.0
+Netherlands,Greece,5206.0
+Netherlands,India,7540.0
+Netherlands,Indonesia,186717.0
+Netherlands,Iran (Islamic Republic of),5187.0
+Netherlands,Iraq,1151.0
+Netherlands,Israel,2958.0
+Netherlands,Italy,14055.0
+Netherlands,Japan,4076.0
+Netherlands,Jordan,389.0
+Netherlands,Kazakhstan,4.0
+Netherlands,Kuwait,647.0
+Netherlands,Latvia,128.0
+Netherlands,Lebanon,1682.0
+Netherlands,Malawi,110.0
+Netherlands,Malaysia,2091.0
+Netherlands,Mali,48.0
+Netherlands,Mexico,658.0
+Netherlands,Morocco,114850.0
+Netherlands,Mozambique,216.0
+Netherlands,Nepal,206.0
+Netherlands,New Zealand,2833.0
+Netherlands,Pakistan,6717.0
+Netherlands,Philippines,3077.0
+Netherlands,Poland,9026.0
+Netherlands,Portugal,7814.0
+Netherlands,Republic of Korea,4145.0
+Netherlands,Republic of Moldova,4.0
+Netherlands,Romania,1665.0
+Netherlands,Russian Federation,2561.0
+Netherlands,Saudi Arabia,446.0
+Netherlands,Serbia,14216.0
+Netherlands,Somalia,1859.0
+Netherlands,Spain,17357.0
+Netherlands,Sri Lanka,4699.0
+Netherlands,Sudan,1725.0
+Netherlands,Sweden,2144.0
+Netherlands,Switzerland,4279.0
+Netherlands,Syrian Arab Republic,2035.0
+Netherlands,Tajikistan,61.0
+Netherlands,Thailand,2502.0
+Netherlands,Turkey,140494.0
+Netherlands,Uganda,321.0
+Netherlands,Ukraine,46.0
+Netherlands,United Arab Emirates,20.0
+Netherlands,United States of America,13659.0
+Netherlands,Uzbekistan,4895.0
+Netherlands,Venezuela (Bolivarian Republic of),1474.0
+Netherlands,Viet Nam,7130.0
+Switzerland,Argentina,4509.0
+Switzerland,Armenia,374.0
+Switzerland,Australia,3033.0
+Switzerland,Austria,48450.0
+Switzerland,Azerbaijan,119.0
+Switzerland,Bangladesh,730.0
+Switzerland,Belarus,140.0
+Switzerland,Belgium,9525.0
+Switzerland,Bosnia and Herzegovina,41166.0
+Switzerland,Brazil,13295.0
+Switzerland,Burkina Faso,206.0
+Switzerland,Canada,6669.0
+Switzerland,Chile,4716.0
+Switzerland,China,8082.0
+Switzerland,Colombia,5057.0
+Switzerland,Côte d'Ivoire,975.0
+Switzerland,Croatia,21387.0
+Switzerland,Cuba,1035.0
+Switzerland,Egypt,3959.0
+Switzerland,El Salvador,369.0
+Switzerland,Ethiopia,1595.0
+Switzerland,France,87249.0
+Switzerland,Georgia,293.0
+Switzerland,Germany,161440.0
+Switzerland,Greece,5583.0
+Switzerland,India,7360.0
+Switzerland,Indonesia,2137.0
+Switzerland,Iran (Islamic Republic of),4686.0
+Switzerland,Iraq,3291.0
+Switzerland,Israel,1754.0
+Switzerland,Italy,208147.0
+Switzerland,Japan,3892.0
+Switzerland,Jordan,279.0
+Switzerland,Kazakhstan,224.0
+Switzerland,Kuwait,176.0
+Switzerland,Kyrgyzstan,39.0
+Switzerland,Latvia,422.0
+Switzerland,Lebanon,3516.0
+Switzerland,Malawi,43.0
+Switzerland,Malaysia,1121.0
+Switzerland,Mali,173.0
+Switzerland,Mexico,2539.0
+Switzerland,Morocco,8362.0
+Switzerland,Mozambique,709.0
+Switzerland,Nepal,353.0
+Switzerland,Netherlands,14877.0
+Switzerland,New Zealand,1017.0
+Switzerland,Pakistan,1918.0
+Switzerland,Philippines,7161.0
+Switzerland,Poland,9473.0
+Switzerland,Portugal,89576.0
+Switzerland,Republic of Korea,1430.0
+Switzerland,Republic of Moldova,155.0
+Switzerland,Romania,6255.0
+Switzerland,Russian Federation,5876.0
+Switzerland,Saudi Arabia,393.0
+Switzerland,Somalia,2647.0
+Switzerland,Spain,54716.0
+Switzerland,Sri Lanka,18837.0
+Switzerland,State of Palestine,275.0
+Switzerland,Sudan,426.0
+Switzerland,Sweden,6101.0
+Switzerland,Syrian Arab Republic,1309.0
+Switzerland,Tajikistan,26.0
+Switzerland,Thailand,8699.0
+Switzerland,Turkey,51936.0
+Switzerland,Uganda,367.0
+Switzerland,Ukraine,1593.0
+Switzerland,United Arab Emirates,124.0
+Switzerland,United States of America,19316.0
+Switzerland,Uzbekistan,96.0
+Switzerland,Venezuela (Bolivarian Republic of),1787.0
+Switzerland,Viet Nam,7338.0
+Cuba,Argentina,373.0
+Cuba,Canada,135.0
+Cuba,Chile,393.0
+Cuba,China,658.0
+Cuba,Colombia,353.0
+Cuba,France,328.0
+Cuba,Germany,752.0
+Cuba,Italy,492.0
+Cuba,Lebanon,123.0
+Cuba,Mexico,889.0
+Cuba,Poland,211.0
+Cuba,Puerto Rico,272.0
+Cuba,Romania,153.0
+Cuba,Russian Federation,4491.0
+Cuba,Spain,10703.0
+Cuba,Ukraine,1367.0
+Cuba,United States of America,1186.0
+Cuba,Venezuela (Bolivarian Republic of),431.0
+Puerto Rico,Argentina,1234.0
+Puerto Rico,Brazil,185.0
+Puerto Rico,Canada,231.0
+Puerto Rico,Chile,924.0
+Puerto Rico,China,339.0
+Puerto Rico,Colombia,3399.0
+Puerto Rico,Cuba,19579.0
+Puerto Rico,Egypt,69.0
+Puerto Rico,El Salvador,519.0
+Puerto Rico,France,278.0
+Puerto Rico,Germany,2231.0
+Puerto Rico,India,96.0
+Puerto Rico,Israel,87.0
+Puerto Rico,Italy,483.0
+Puerto Rico,Japan,163.0
+Puerto Rico,Jordan,175.0
+Puerto Rico,Lebanon,35.0
+Puerto Rico,Mexico,1907.0
+Puerto Rico,Netherlands,53.0
+Puerto Rico,Philippines,274.0
+Puerto Rico,Poland,36.0
+Puerto Rico,Portugal,68.0
+Puerto Rico,Republic of Korea,72.0
+Puerto Rico,Spain,4542.0
+Puerto Rico,Thailand,35.0
+Puerto Rico,Turkey,42.0
+Puerto Rico,United States of America,227483.0
+Puerto Rico,Venezuela (Bolivarian Republic of),1264.0
+Puerto Rico,Viet Nam,124.0
+Central America,Argentina,6831.0
+Central America,Armenia,66.0
+Central America,Australia,384.0
+Central America,Austria,622.0
+Central America,Azerbaijan,2.0
+Central America,Bangladesh,66.0
+Central America,Belarus,5.0
+Central America,Belgium,1122.0
+Central America,Brazil,3384.0
+Central America,Canada,5821.0
+Central America,Chile,6339.0
+Central America,China,13294.0
+Central America,"China, Hong Kong Special Administrative Region",1751.0
+Central America,Colombia,24583.0
+Central America,Côte d'Ivoire,141.0
+Central America,Croatia,121.0
+Central America,Cuba,12150.0
+Central America,Egypt,259.0
+Central America,El Salvador,730358.0
+Central America,Ethiopia,38.0
+Central America,France,5731.0
+Central America,Georgia,10.0
+Central America,Germany,7694.0
+Central America,Greece,518.0
+Central America,India,1914.0
+Central America,Indonesia,158.0
+Central America,Iran (Islamic Republic of),202.0
+Central America,Iraq,33.0
+Central America,Israel,2035.0
+Central America,Italy,6466.0
+Central America,Japan,3756.0
+Central America,Jordan,130.0
+Central America,Kazakhstan,5.0
+Central America,Latvia,22.0
+Central America,Lebanon,1972.0
+Central America,Malaysia,38.0
+Central America,Mexico,16078.0
+Central America,Morocco,227.0
+Central America,Mozambique,3.0
+Central America,Nepal,7.0
+Central America,Netherlands,1438.0
+Central America,New Zealand,66.0
+Central America,Pakistan,89.0
+Central America,Philippines,527.0
+Central America,Poland,2089.0
+Central America,Portugal,431.0
+Central America,Puerto Rico,2138.0
+Central America,Republic of Korea,943.0
+Central America,Republic of Moldova,3.0
+Central America,Romania,378.0
+Central America,Russian Federation,2533.0
+Central America,Saudi Arabia,237.0
+Central America,Serbia,32.0
+Central America,Somalia,18.0
+Central America,Spain,31682.0
+Central America,Sri Lanka,1.0
+Central America,State of Palestine,279.0
+Central America,Sudan,1.0
+Central America,Sweden,586.0
+Central America,Switzerland,2047.0
+Central America,Syrian Arab Republic,654.0
+Central America,Thailand,42.0
+Central America,Turkey,345.0
+Central America,Uganda,8.0
+Central America,Ukraine,531.0
+Central America,United States of America,232303.0
+Central America,Uzbekistan,1.0
+Central America,Venezuela (Bolivarian Republic of),3569.0
+Central America,Viet Nam,88.0
+El Salvador,Argentina,255.0
+El Salvador,Australia,33.0
+El Salvador,Austria,18.0
+El Salvador,Bangladesh,11.0
+El Salvador,Belgium,95.0
+El Salvador,Brazil,329.0
+El Salvador,Canada,508.0
+El Salvador,Chile,380.0
+El Salvador,China,260.0
+El Salvador,"China, Hong Kong Special Administrative Region",13.0
+El Salvador,Colombia,386.0
+El Salvador,Cuba,84.0
+El Salvador,France,200.0
+El Salvador,Germany,464.0
+El Salvador,India,18.0
+El Salvador,Iran (Islamic Republic of),20.0
+El Salvador,Israel,177.0
+El Salvador,Italy,391.0
+El Salvador,Japan,40.0
+El Salvador,Mexico,2457.0
+El Salvador,Netherlands,71.0
+El Salvador,Philippines,31.0
+El Salvador,Portugal,20.0
+El Salvador,Puerto Rico,109.0
+El Salvador,Republic of Korea,208.0
+El Salvador,Russian Federation,29.0
+El Salvador,Spain,855.0
+El Salvador,State of Palestine,75.0
+El Salvador,Sweden,33.0
+El Salvador,Switzerland,87.0
+El Salvador,United States of America,8033.0
+El Salvador,Venezuela (Bolivarian Republic of),258.0
+Mexico,Argentina,4340.0
+Mexico,Armenia,60.0
+Mexico,Australia,116.0
+Mexico,Austria,429.0
+Mexico,Bangladesh,35.0
+Mexico,Belgium,730.0
+Mexico,Brazil,1682.0
+Mexico,Canada,3100.0
+Mexico,Chile,2783.0
+Mexico,China,1240.0
+Mexico,Colombia,4660.0
+Mexico,Côte d'Ivoire,139.0
+Mexico,Croatia,64.0
+Mexico,Cuba,2660.0
+Mexico,Egypt,197.0
+Mexico,El Salvador,301106.0
+Mexico,France,4190.0
+Mexico,Germany,4560.0
+Mexico,Greece,255.0
+Mexico,India,128.0
+Mexico,Indonesia,69.0
+Mexico,Iran (Islamic Republic of),58.0
+Mexico,Iraq,23.0
+Mexico,Israel,1195.0
+Mexico,Italy,3503.0
+Mexico,Japan,3096.0
+Mexico,Jordan,35.0
+Mexico,Latvia,21.0
+Mexico,Lebanon,1542.0
+Mexico,Malaysia,23.0
+Mexico,Morocco,186.0
+Mexico,Netherlands,638.0
+Mexico,New Zealand,35.0
+Mexico,Pakistan,23.0
+Mexico,Philippines,186.0
+Mexico,Poland,1693.0
+Mexico,Portugal,163.0
+Mexico,Puerto Rico,1287.0
+Mexico,Republic of Korea,128.0
+Mexico,Romania,278.0
+Mexico,Russian Federation,1171.0
+Mexico,Saudi Arabia,186.0
+Mexico,Serbia,5.0
+Mexico,Spain,24620.0
+Mexico,State of Palestine,2.0
+Mexico,Sweden,324.0
+Mexico,Switzerland,1195.0
+Mexico,Syrian Arab Republic,510.0
+Mexico,Thailand,35.0
+Mexico,Turkey,290.0
+Mexico,Ukraine,250.0
+Mexico,United States of America,198230.0
+Mexico,Venezuela (Bolivarian Republic of),1460.0
+Mexico,Viet Nam,81.0
+South America,Argentina,169635.0
+South America,Armenia,1300.0
+South America,Australia,2556.0
+South America,Austria,11398.0
+South America,Azerbaijan,3.0
+South America,Bangladesh,5.0
+South America,Belarus,675.0
+South America,Belgium,6008.0
+South America,Bosnia and Herzegovina,27.0
+South America,Brazil,190469.0
+South America,Burkina Faso,27.0
+South America,Canada,9863.0
+South America,Chile,288739.0
+South America,China,31229.0
+South America,"China, Hong Kong Special Administrative Region",610.0
+South America,Colombia,607193.0
+South America,Côte d'Ivoire,17.0
+South America,Croatia,2889.0
+South America,Cuba,16991.0
+South America,Egypt,5529.0
+South America,El Salvador,2434.0
+South America,Ethiopia,118.0
+South America,France,42820.0
+South America,Georgia,28.0
+South America,Germany,63827.0
+South America,Greece,8226.0
+South America,India,1864.0
+South America,Indonesia,290.0
+South America,Iran (Islamic Republic of),771.0
+South America,Iraq,253.0
+South America,Israel,7225.0
+South America,Italy,499110.0
+South America,Japan,101195.0
+South America,Jordan,1069.0
+South America,Kazakhstan,5.0
+South America,Kuwait,93.0
+South America,Kyrgyzstan,4.0
+South America,Latvia,458.0
+South America,Lebanon,30386.0
+South America,Malawi,1.0
+South America,Malaysia,105.0
+South America,Mali,10.0
+South America,Mexico,22290.0
+South America,Morocco,2201.0
+South America,Mozambique,1074.0
+South America,Nepal,7.0
+South America,Netherlands,8088.0
+South America,New Zealand,369.0
+South America,Pakistan,354.0
+South America,Philippines,705.0
+South America,Poland,49710.0
+South America,Portugal,361783.0
+South America,Puerto Rico,1972.0
+South America,Republic of Korea,17742.0
+South America,Republic of Moldova,1006.0
+South America,Romania,13087.0
+South America,Russian Federation,18857.0
+South America,Saudi Arabia,1254.0
+South America,Serbia,730.0
+South America,Somalia,16.0
+South America,Spain,456022.0
+South America,Sri Lanka,12.0
+South America,State of Palestine,848.0
+South America,Sudan,23.0
+South America,Sweden,2678.0
+South America,Switzerland,8810.0
+South America,Syrian Arab Republic,24839.0
+South America,Tajikistan,2.0
+South America,Thailand,233.0
+South America,Turkey,3934.0
+South America,Uganda,14.0
+South America,Ukraine,4318.0
+South America,United Arab Emirates,46.0
+South America,United States of America,74695.0
+South America,Uzbekistan,40.0
+South America,Venezuela (Bolivarian Republic of),45158.0
+South America,Viet Nam,48.0
+Argentina,Armenia,1236.0
+Argentina,Australia,625.0
+Argentina,Austria,4256.0
+Argentina,Belarus,669.0
+Argentina,Belgium,1151.0
+Argentina,Brazil,34359.0
+Argentina,Burkina Faso,26.0
+Argentina,Canada,796.0
+Argentina,Chile,223528.0
+Argentina,China,4268.0
+Argentina,"China, Hong Kong Special Administrative Region",9.0
+Argentina,Colombia,2702.0
+Argentina,Côte d'Ivoire,1.0
+Argentina,Croatia,2171.0
+Argentina,Cuba,1427.0
+Argentina,Egypt,522.0
+Argentina,El Salvador,182.0
+Argentina,Ethiopia,71.0
+Argentina,France,6463.0
+Argentina,Germany,15674.0
+Argentina,Greece,3197.0
+Argentina,India,215.0
+Argentina,Indonesia,47.0
+Argentina,Iran (Islamic Republic of),302.0
+Argentina,Iraq,81.0
+Argentina,Israel,1466.0
+Argentina,Italy,336040.0
+Argentina,Japan,5812.0
+Argentina,Jordan,160.0
+Argentina,Latvia,270.0
+Argentina,Lebanon,3248.0
+Argentina,Malaysia,6.0
+Argentina,Mexico,2332.0
+Argentina,Morocco,466.0
+Argentina,Mozambique,25.0
+Argentina,Netherlands,943.0
+Argentina,New Zealand,24.0
+Argentina,Pakistan,10.0
+Argentina,Philippines,128.0
+Argentina,Poland,29520.0
+Argentina,Portugal,13551.0
+Argentina,Puerto Rico,210.0
+Argentina,Republic of Korea,10229.0
+Argentina,Republic of Moldova,1003.0
+Argentina,Romania,3713.0
+Argentina,Russian Federation,5016.0
+Argentina,Saudi Arabia,175.0
+Argentina,Somalia,4.0
+Argentina,Spain,229535.0
+Argentina,Sri Lanka,6.0
+Argentina,Sudan,18.0
+Argentina,Sweden,566.0
+Argentina,Switzerland,2175.0
+Argentina,Syrian Arab Republic,4931.0
+Argentina,Thailand,133.0
+Argentina,Turkey,2498.0
+Argentina,Uganda,1.0
+Argentina,Ukraine,3583.0
+Argentina,United States of America,9992.0
+Argentina,Venezuela (Bolivarian Republic of),1981.0
+Argentina,Viet Nam,11.0
+Brazil,Argentina,28350.0
+Brazil,Australia,297.0
+Brazil,Austria,4756.0
+Brazil,Belgium,1887.0
+Brazil,Canada,970.0
+Brazil,Chile,22243.0
+Brazil,China,8532.0
+Brazil,Colombia,2223.0
+Brazil,Cuba,442.0
+Brazil,Egypt,4192.0
+Brazil,El Salvador,405.0
+Brazil,France,8096.0
+Brazil,Germany,25679.0
+Brazil,Greece,3523.0
+Brazil,India,697.0
+Brazil,Israel,2137.0
+Brazil,Italy,70081.0
+Brazil,Japan,86768.0
+Brazil,Lebanon,17987.0
+Brazil,Mexico,792.0
+Brazil,Mozambique,987.0
+Brazil,Netherlands,3535.0
+Brazil,Pakistan,127.0
+Brazil,Poland,13225.0
+Brazil,Portugal,274924.0
+Brazil,Romania,6604.0
+Brazil,Russian Federation,11249.0
+Brazil,Spain,59188.0
+Brazil,Sweden,457.0
+Brazil,Switzerland,2886.0
+Brazil,Syrian Arab Republic,4434.0
+Brazil,Turkey,1031.0
+Brazil,United States of America,11806.0
+Brazil,Venezuela (Bolivarian Republic of),1220.0
+Chile,Argentina,32696.0
+Chile,Armenia,21.0
+Chile,Australia,675.0
+Chile,Austria,594.0
+Chile,Azerbaijan,3.0
+Chile,Belarus,6.0
+Chile,Belgium,1013.0
+Chile,Bosnia and Herzegovina,6.0
+Chile,Brazil,4332.0
+Chile,Burkina Faso,1.0
+Chile,Canada,1051.0
+Chile,China,1124.0
+Chile,"China, Hong Kong Special Administrative Region",29.0
+Chile,Colombia,1554.0
+Chile,Côte d'Ivoire,12.0
+Chile,Croatia,211.0
+Chile,Cuba,518.0
+Chile,Egypt,84.0
+Chile,El Salvador,226.0
+Chile,Ethiopia,14.0
+Chile,France,2147.0
+Chile,Georgia,16.0
+Chile,Germany,5379.0
+Chile,Greece,188.0
+Chile,India,274.0
+Chile,Indonesia,51.0
+Chile,Iran (Islamic Republic of),82.0
+Chile,Iraq,22.0
+Chile,Israel,1367.0
+Chile,Italy,4422.0
+Chile,Japan,645.0
+Chile,Jordan,139.0
+Chile,Kazakhstan,5.0
+Chile,Kuwait,5.0
+Chile,Kyrgyzstan,4.0
+Chile,Latvia,47.0
+Chile,Lebanon,211.0
+Chile,Malawi,1.0
+Chile,Malaysia,22.0
+Chile,Mali,10.0
+Chile,Mexico,746.0
+Chile,Morocco,62.0
+Chile,Mozambique,15.0
+Chile,Nepal,7.0
+Chile,Netherlands,462.0
+Chile,New Zealand,105.0
+Chile,Pakistan,42.0
+Chile,Philippines,92.0
+Chile,Poland,465.0
+Chile,Portugal,127.0
+Chile,Puerto Rico,121.0
+Chile,Republic of Korea,663.0
+Chile,Republic of Moldova,3.0
+Chile,Romania,435.0
+Chile,Russian Federation,449.0
+Chile,Saudi Arabia,25.0
+Chile,Somalia,12.0
+Chile,Spain,9710.0
+Chile,Sri Lanka,6.0
+Chile,State of Palestine,390.0
+Chile,Sudan,5.0
+Chile,Sweden,731.0
+Chile,Switzerland,696.0
+Chile,Syrian Arab Republic,358.0
+Chile,Tajikistan,2.0
+Chile,Thailand,22.0
+Chile,Turkey,178.0
+Chile,Uganda,11.0
+Chile,Ukraine,35.0
+Chile,United Arab Emirates,8.0
+Chile,United States of America,5650.0
+Chile,Uzbekistan,40.0
+Chile,Venezuela (Bolivarian Republic of),2349.0
+Chile,Viet Nam,10.0
+Colombia,Argentina,2359.0
+Colombia,Australia,202.0
+Colombia,Austria,280.0
+Colombia,Belgium,377.0
+Colombia,Brazil,1728.0
+Colombia,Canada,682.0
+Colombia,Chile,1859.0
+Colombia,China,1233.0
+Colombia,"China, Hong Kong Special Administrative Region",32.0
+Colombia,Croatia,52.0
+Colombia,Cuba,1296.0
+Colombia,Egypt,179.0
+Colombia,El Salvador,297.0
+Colombia,France,1905.0
+Colombia,Germany,2679.0
+Colombia,Greece,146.0
+Colombia,India,101.0
+Colombia,Indonesia,77.0
+Colombia,Iran (Islamic Republic of),61.0
+Colombia,Iraq,56.0
+Colombia,Israel,605.0
+Colombia,Italy,2660.0
+Colombia,Japan,515.0
+Colombia,Jordan,237.0
+Colombia,Kuwait,23.0
+Colombia,Latvia,17.0
+Colombia,Lebanon,1078.0
+Colombia,Mexico,1908.0
+Colombia,Morocco,73.0
+Colombia,Netherlands,425.0
+Colombia,New Zealand,48.0
+Colombia,Pakistan,39.0
+Colombia,Philippines,56.0
+Colombia,Poland,495.0
+Colombia,Portugal,133.0
+Colombia,Puerto Rico,432.0
+Colombia,Republic of Korea,143.0
+Colombia,Romania,458.0
+Colombia,Russian Federation,493.0
+Colombia,Saudi Arabia,96.0
+Colombia,Spain,5631.0
+Colombia,Sweden,175.0
+Colombia,Switzerland,663.0
+Colombia,Syrian Arab Republic,1238.0
+Colombia,Turkey,73.0
+Colombia,Ukraine,208.0
+Colombia,United Arab Emirates,38.0
+Colombia,United States of America,13478.0
+Colombia,Venezuela (Bolivarian Republic of),33123.0
+Venezuela (Bolivarian Republic of),Argentina,9483.0
+Venezuela (Bolivarian Republic of),Armenia,30.0
+Venezuela (Bolivarian Republic of),Australia,131.0
+Venezuela (Bolivarian Republic of),Austria,1020.0
+Venezuela (Bolivarian Republic of),Belgium,514.0
+Venezuela (Bolivarian Republic of),Bosnia and Herzegovina,21.0
+Venezuela (Bolivarian Republic of),Brazil,4323.0
+Venezuela (Bolivarian Republic of),Canada,981.0
+Venezuela (Bolivarian Republic of),Chile,22198.0
+Venezuela (Bolivarian Republic of),China,6458.0
+Venezuela (Bolivarian Republic of),"China, Hong Kong Special Administrative Region",507.0
+Venezuela (Bolivarian Republic of),Colombia,555578.0
+Venezuela (Bolivarian Republic of),Croatia,363.0
+Venezuela (Bolivarian Republic of),Cuba,11559.0
+Venezuela (Bolivarian Republic of),Egypt,472.0
+Venezuela (Bolivarian Republic of),El Salvador,1017.0
+Venezuela (Bolivarian Republic of),Ethiopia,29.0
+Venezuela (Bolivarian Republic of),France,4664.0
+Venezuela (Bolivarian Republic of),Georgia,12.0
+Venezuela (Bolivarian Republic of),Germany,4895.0
+Venezuela (Bolivarian Republic of),Greece,1092.0
+Venezuela (Bolivarian Republic of),India,229.0
+Venezuela (Bolivarian Republic of),Indonesia,52.0
+Venezuela (Bolivarian Republic of),Iran (Islamic Republic of),201.0
+Venezuela (Bolivarian Republic of),Iraq,68.0
+Venezuela (Bolivarian Republic of),Israel,1035.0
+Venezuela (Bolivarian Republic of),Italy,64792.0
+Venezuela (Bolivarian Republic of),Japan,763.0
+Venezuela (Bolivarian Republic of),Jordan,462.0
+Venezuela (Bolivarian Republic of),Kuwait,63.0
+Venezuela (Bolivarian Republic of),Latvia,124.0
+Venezuela (Bolivarian Republic of),Lebanon,7601.0
+Venezuela (Bolivarian Republic of),Malaysia,30.0
+Venezuela (Bolivarian Republic of),Mexico,2886.0
+Venezuela (Bolivarian Republic of),Morocco,1551.0
+Venezuela (Bolivarian Republic of),Mozambique,47.0
+Venezuela (Bolivarian Republic of),Netherlands,649.0
+Venezuela (Bolivarian Republic of),New Zealand,16.0
+Venezuela (Bolivarian Republic of),Pakistan,12.0
+Venezuela (Bolivarian Republic of),Philippines,143.0
+Venezuela (Bolivarian Republic of),Poland,803.0
+Venezuela (Bolivarian Republic of),Portugal,71582.0
+Venezuela (Bolivarian Republic of),Puerto Rico,912.0
+Venezuela (Bolivarian Republic of),Republic of Korea,245.0
+Venezuela (Bolivarian Republic of),Romania,774.0
+Venezuela (Bolivarian Republic of),Russian Federation,597.0
+Venezuela (Bolivarian Republic of),Saudi Arabia,894.0
+Venezuela (Bolivarian Republic of),Serbia,730.0
+Venezuela (Bolivarian Republic of),Spain,109078.0
+Venezuela (Bolivarian Republic of),State of Palestine,425.0
+Venezuela (Bolivarian Republic of),Sweden,231.0
+Venezuela (Bolivarian Republic of),Switzerland,854.0
+Venezuela (Bolivarian Republic of),Syrian Arab Republic,13833.0
+Venezuela (Bolivarian Republic of),Thailand,62.0
+Venezuela (Bolivarian Republic of),Turkey,115.0
+Venezuela (Bolivarian Republic of),Ukraine,187.0
+Venezuela (Bolivarian Republic of),United States of America,11639.0
+Venezuela (Bolivarian Republic of),Viet Nam,10.0
+Canada,Argentina,10660.0
+Canada,Armenia,1771.0
+Canada,Australia,13390.0
+Canada,Austria,25600.0
+Canada,Azerbaijan,1041.0
+Canada,Bangladesh,4203.0
+Canada,Belarus,4227.0
+Canada,Belgium,21575.0
+Canada,Bosnia and Herzegovina,25135.0
+Canada,Brazil,7028.0
+Canada,Burkina Faso,38.0
+Canada,Chile,21945.0
+Canada,China,168079.0
+Canada,"China, Hong Kong Special Administrative Region",230328.0
+Canada,Colombia,7547.0
+Canada,Côte d'Ivoire,1670.0
+Canada,Croatia,862.0
+Canada,Cuba,1737.0
+Canada,Egypt,26881.0
+Canada,El Salvador,27145.0
+Canada,Ethiopia,13765.0
+Canada,France,52932.0
+Canada,Georgia,749.0
+Canada,Germany,173222.0
+Canada,Greece,80288.0
+Canada,India,166640.0
+Canada,Indonesia,7298.0
+Canada,Iran (Islamic Republic of),29467.0
+Canada,Iraq,6875.0
+Canada,Israel,16092.0
+Canada,Italy,337392.0
+Canada,Japan,11783.0
+Canada,Jordan,2025.0
+Canada,Kazakhstan,3661.0
+Canada,Kuwait,2442.0
+Canada,Kyrgyzstan,580.0
+Canada,Latvia,7412.0
+Canada,Lebanon,52394.0
+Canada,Malawi,293.0
+Canada,Malaysia,15453.0
+Canada,Mali,111.0
+Canada,Mexico,18610.0
+Canada,Morocco,16116.0
+Canada,Mozambique,691.0
+Canada,Nepal,120.0
+Canada,Netherlands,124373.0
+Canada,New Zealand,7182.0
+Canada,Pakistan,24161.0
+Canada,Philippines,118304.0
+Canada,Poland,177219.0
+Canada,Portugal,154655.0
+Canada,Puerto Rico,182.0
+Canada,Republic of Korea,31722.0
+Canada,Republic of Moldova,2284.0
+Canada,Romania,32422.0
+Canada,Russian Federation,95333.0
+Canada,Saudi Arabia,1732.0
+Canada,Somalia,19517.0
+Canada,Spain,10713.0
+Canada,Sri Lanka,24410.0
+Canada,State of Palestine,5397.0
+Canada,Sudan,1324.0
+Canada,Sweden,7489.0
+Canada,Switzerland,15674.0
+Canada,Syrian Arab Republic,10560.0
+Canada,Tajikistan,111.0
+Canada,Thailand,5585.0
+Canada,Turkey,11692.0
+Canada,Uganda,8598.0
+Canada,Ukraine,50845.0
+Canada,United Arab Emirates,1218.0
+Canada,United States of America,238998.0
+Canada,Uzbekistan,1459.0
+Canada,Venezuela (Bolivarian Republic of),3339.0
+Canada,Viet Nam,108997.0
+United States of America,Argentina,92563.0
+United States of America,Armenia,41481.0
+United States of America,Australia,42267.0
+United States of America,Austria,87673.0
+United States of America,Azerbaijan,9026.0
+United States of America,Bangladesh,21414.0
+United States of America,Belarus,21579.0
+United States of America,Belgium,34366.0
+United States of America,Bosnia and Herzegovina,55354.0
+United States of America,Brazil,82489.0
+United States of America,Canada,744830.0
+United States of America,Chile,55681.0
+United States of America,China,773939.0
+United States of America,"China, Hong Kong Special Administrative Region",147131.0
+United States of America,Colombia,286124.0
+United States of America,Côte d'Ivoire,1388.0
+United States of America,Croatia,22927.0
+United States of America,Cuba,736971.0
+United States of America,Egypt,66313.0
+United States of America,El Salvador,465433.0
+United States of America,Ethiopia,34805.0
+United States of America,France,119233.0
+United States of America,Georgia,6689.0
+United States of America,Germany,711929.0
+United States of America,Greece,177398.0
+United States of America,India,450406.0
+United States of America,Indonesia,48387.0
+United States of America,Iran (Islamic Republic of),210941.0
+United States of America,Iraq,44916.0
+United States of America,Israel,86048.0
+United States of America,Italy,580592.0
+United States of America,Japan,290128.0
+United States of America,Jordan,31871.0
+United States of America,Kazakhstan,5816.0
+United States of America,Kuwait,8889.0
+United States of America,Kyrgyzstan,1509.0
+United States of America,Latvia,26179.0
+United States of America,Lebanon,86369.0
+United States of America,Malaysia,33834.0
+United States of America,Mexico,4298014.0
+United States of America,Morocco,15541.0
+United States of America,Nepal,2262.0
+United States of America,Netherlands,96198.0
+United States of America,New Zealand,15415.0
+United States of America,Pakistan,91889.0
+United States of America,Philippines,912674.0
+United States of America,Poland,388328.0
+United States of America,Portugal,390588.0
+United States of America,Puerto Rico,1180383.0
+United States of America,Republic of Korea,568397.0
+United States of America,Republic of Moldova,10932.0
+United States of America,Romania,91106.0
+United States of America,Russian Federation,190654.0
+United States of America,Saudi Arabia,12632.0
+United States of America,Serbia,5763.0
+United States of America,Somalia,2437.0
+United States of America,Spain,76415.0
+United States of America,Sri Lanka,14022.0
+United States of America,State of Palestine,21070.0
+United States of America,Sudan,4423.0
+United States of America,Sweden,53676.0
+United States of America,Switzerland,39130.0
+United States of America,Syrian Arab Republic,36782.0
+United States of America,Tajikistan,1693.0
+United States of America,Thailand,106919.0
+United States of America,Turkey,55087.0
+United States of America,Uganda,6684.0
+United States of America,Ukraine,154211.0
+United States of America,United Arab Emirates,1656.0
+United States of America,Uzbekistan,14633.0
+United States of America,Venezuela (Bolivarian Republic of),42119.0
+United States of America,Viet Nam,543262.0
+Australia and New Zealand,Argentina,13297.0
+Australia and New Zealand,Australia,47778.0
+Australia and New Zealand,Austria,23148.0
+Australia and New Zealand,Bangladesh,252.0
+Australia and New Zealand,Brazil,718.0
+Australia and New Zealand,Canada,33440.0
+Australia and New Zealand,Chile,29357.0
+Australia and New Zealand,China,104532.0
+Australia and New Zealand,"China, Hong Kong Special Administrative Region",4839.0
+Australia and New Zealand,Colombia,235.0
+Australia and New Zealand,Croatia,673.0
+Australia and New Zealand,Egypt,40007.0
+Australia and New Zealand,Ethiopia,153.0
+Australia and New Zealand,France,16087.0
+Australia and New Zealand,Germany,129088.0
+Australia and New Zealand,Greece,144973.0
+Australia and New Zealand,India,77748.0
+Australia and New Zealand,Indonesia,40303.0
+Australia and New Zealand,Iran (Islamic Republic of),17622.0
+Australia and New Zealand,Iraq,967.0
+Australia and New Zealand,Israel,7593.0
+Australia and New Zealand,Italy,265813.0
+Australia and New Zealand,Japan,23439.0
+Australia and New Zealand,Latvia,9930.0
+Australia and New Zealand,Lebanon,80135.0
+Australia and New Zealand,Malaysia,8661.0
+Australia and New Zealand,Nepal,72.0
+Australia and New Zealand,Netherlands,126504.0
+Australia and New Zealand,New Zealand,292029.0
+Australia and New Zealand,Pakistan,28.0
+Australia and New Zealand,Philippines,93052.0
+Australia and New Zealand,Poland,73948.0
+Australia and New Zealand,Portugal,18712.0
+Australia and New Zealand,Republic of Korea,24018.0
+Australia and New Zealand,Romania,12255.0
+Australia and New Zealand,Russian Federation,1072.0
+Australia and New Zealand,Saudi Arabia,51.0
+Australia and New Zealand,Somalia,415.0
+Australia and New Zealand,Spain,14779.0
+Australia and New Zealand,Sri Lanka,47976.0
+Australia and New Zealand,Sweden,522.0
+Australia and New Zealand,Switzerland,11202.0
+Australia and New Zealand,Thailand,18171.0
+Australia and New Zealand,Turkey,32546.0
+Australia and New Zealand,Ukraine,12414.0
+Australia and New Zealand,United States of America,60753.0
+Australia and New Zealand,Viet Nam,137112.0
+Australia,Argentina,13155.0
+Australia,Armenia,388.0
+Australia,Austria,22977.0
+Australia,Azerbaijan,99.0
+Australia,Bangladesh,2315.0
+Australia,Belarus,260.0
+Australia,Belgium,4620.0
+Australia,Bosnia and Herzegovina,22312.0
+Australia,Brazil,2926.0
+Australia,Burkina Faso,30.0
+Australia,Canada,27452.0
+Australia,Chile,29145.0
+Australia,China,97526.0
+Australia,"China, Hong Kong Special Administrative Region",57852.0
+Australia,Colombia,2106.0
+Australia,Côte d'Ivoire,34.0
+Australia,Croatia,48565.0
+Australia,Cuba,361.0
+Australia,Egypt,40628.0
+Australia,El Salvador,8774.0
+Australia,Ethiopia,1336.0
+Australia,France,15533.0
+Australia,Georgia,17.0
+Australia,Germany,126452.0
+Australia,Greece,148090.0
+Australia,India,69928.0
+Australia,Indonesia,39102.0
+Australia,Iran (Islamic Republic of),17599.0
+Australia,Iraq,5202.0
+Australia,Israel,7756.0
+Australia,Italy,271095.0
+Australia,Japan,21752.0
+Australia,Jordan,2175.0
+Australia,Kazakhstan,297.0
+Australia,Kuwait,919.0
+Australia,Kyrgyzstan,101.0
+Australia,Latvia,10144.0
+Australia,Lebanon,81858.0
+Australia,Malawi,360.0
+Australia,Malaysia,72135.0
+Australia,Mali,24.0
+Australia,Mexico,777.0
+Australia,Morocco,984.0
+Australia,Mozambique,386.0
+Australia,Nepal,404.0
+Australia,Netherlands,104866.0
+Australia,New Zealand,298309.0
+Australia,Pakistan,5949.0
+Australia,Philippines,90580.0
+Australia,Poland,74954.0
+Australia,Portugal,19115.0
+Australia,Puerto Rico,46.0
+Australia,Republic of Korea,23735.0
+Australia,Republic of Moldova,15.0
+Australia,Romania,12241.0
+Australia,Russian Federation,8365.0
+Australia,Saudi Arabia,586.0
+Australia,Serbia,44312.0
+Australia,Somalia,361.0
+Australia,Spain,15097.0
+Australia,Sri Lanka,46660.0
+Australia,State of Palestine,2753.0
+Australia,Sudan,1218.0
+Australia,Sweden,5694.0
+Australia,Switzerland,9905.0
+Australia,Syrian Arab Republic,5351.0
+Australia,Tajikistan,41.0
+Australia,Thailand,15834.0
+Australia,Turkey,33246.0
+Australia,Uganda,925.0
+Australia,Ukraine,12428.0
+Australia,United Arab Emirates,561.0
+Australia,United States of America,53575.0
+Australia,Uzbekistan,245.0
+Australia,Venezuela (Bolivarian Republic of),606.0
+Australia,Viet Nam,136918.0
+New Zealand,Argentina,419.0
+New Zealand,Australia,47778.0
+New Zealand,Austria,655.0
+New Zealand,Bangladesh,252.0
+New Zealand,Brazil,718.0
+New Zealand,Canada,6566.0
+New Zealand,Chile,826.0
+New Zealand,China,9059.0
+New Zealand,"China, Hong Kong Special Administrative Region",4839.0
+New Zealand,Colombia,235.0
+New Zealand,Croatia,673.0
+New Zealand,Egypt,234.0
+New Zealand,Ethiopia,153.0
+New Zealand,France,881.0
+New Zealand,Germany,5298.0
+New Zealand,India,9292.0
+New Zealand,Indonesia,2024.0
+New Zealand,Iran (Islamic Republic of),394.0
+New Zealand,Iraq,967.0
+New Zealand,Italy,425.0
+New Zealand,Japan,2145.0
+New Zealand,Malaysia,8661.0
+New Zealand,Nepal,72.0
+New Zealand,Netherlands,23845.0
+New Zealand,Pakistan,28.0
+New Zealand,Philippines,4379.0
+New Zealand,Poland,572.0
+New Zealand,Republic of Korea,783.0
+New Zealand,Romania,271.0
+New Zealand,Russian Federation,1072.0
+New Zealand,Saudi Arabia,51.0
+New Zealand,Somalia,415.0
+New Zealand,Sri Lanka,2298.0
+New Zealand,Sweden,522.0
+New Zealand,Switzerland,1505.0
+New Zealand,Thailand,2671.0
+New Zealand,Ukraine,247.0
+New Zealand,United States of America,8305.0
+New Zealand,Viet Nam,3076.0
